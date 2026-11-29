@@ -1,8 +1,8 @@
 # 🎬 Video Notes
 
 > YouTube 影片 / 技術文章 的結構化筆記 + 語音導覽。由 Ryo 🐱 自動整理。
-> **209 支內容** · 495 個音檔 · 135 個逐字稿 · 178 個口播稿
-> 最後更新 2026-11-24
+> **210 支內容** · 497 個音檔 · 136 個逐字稿 · 179 個口播稿
+> 最後更新 2026-11-29
 
 ---
 
@@ -15,7 +15,9 @@
 
 ## ⭐ 最新加入
 
-> 最近 17 支影片
+> 最近 18 支影片
+
+- **2026-11-28** | 聚焦360（YouTube 頻道，轉述 Jeremy Utley 專訪 EO 的內容） | [AI 讓大多數人創造力反而下降了，史丹佛教授找到原因｜Jeremy Utley](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) · 9:35（575s） · 中文旁白+英文原聲（逐字核對 EO 原片） · xiaotian_clone_v1 · Bar 1 1663 chars / Bar 2 0.00/1K / Bar 3 8.83%
 
 - **2026-11-23** | Steve Eisman（做空次級房貸的著名投資人、《大空頭》原型、主持投資 podcast）× Steven Bartlett（The Diary Of A CEO 主持）| [The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! — 預言 2008 崩盤的人警告：AI 泡沫若兩家倒閉美國隔天衰退 + Nvidia 七成營收集中五客戶 + 資訊科技佔標普 500 四成（史上最大）+ 誘因永遠凌駕倫理 + 加密貨幣論述與資產反向而行 + 買房不如租屋 + 普通人唯一解：標普 500 指數基金](財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) · 1:33:59（5639s）· en-orig JSON3 自動字幕 + 繁中翻譯 · xiaotian_clone_v1 · Bar 1 1790 chars / Bar 2 0.00/1K / Bar 3 9.08%
 
@@ -45,8 +47,9 @@
 > 每行包含完整 artifacts：📄 note / 📝 逐字稿 / 🎙️ 口播稿 / 🔊 音檔三格式
 
 | 日期 | 標題 | 講者 | 時長 | Artifacts |
-| 2026-11-23 | [The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! — 預言 2008 崩盤的人警告：AI 泡沫若兩家倒閉美國隔天衰退 + Nvidia 七成營收集中五客戶 + 資訊科技佔標普 500 四成（史上最大）+ 誘因永遠凌駕倫理 + 加密貨幣論述與資產反向而行 + 買房不如租屋 + 普通人唯一解：標普 500 指數基金](財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) | Steve Eisman × Steven Bartlett | 1:33:59（5639s） | [📄 note](../財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) · [📝 逐字稿](../transcripts/20261123_SteveEisman_AI泡沫與衰退預警_逐字稿.txt) · [🎙️ 口播稿](../transcripts/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.txt) · [🔊 opus](../audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.opus) · [🔊 m4a](../audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.m4a) · [🔊 mp3](../audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.mp3) |
 |------|------|------|------|-----------|
+| 2026-11-23 | [The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! — 預言 2008 崩盤的人警告：AI 泡沫若兩家倒閉美國隔天衰退 + Nvidia 七成營收集中五客戶 + 資訊科技佔標普 500 四成（史上最大）+ 誘因永遠凌駕倫理 + 加密貨幣論述與資產反向而行 + 買房不如租屋 + 普通人唯一解：標普 500 指數基金](財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) | Steve Eisman × Steven Bartlett | 1:33:59（5639s） | [📄 note](../財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) · [📝 逐字稿](../transcripts/20261123_SteveEisman_AI泡沫與衰退預警_逐字稿.txt) · [🎙️ 口播稿](../transcripts/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.txt) · [🔊 opus](../audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.opus) · [🔊 m4a](../audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.m4a) · [🔊 mp3](../audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.mp3) |
+| 2026-11-28 | [AI 讓大多數人創造力反而下降了，史丹佛教授找到原因｜Jeremy Utley](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) | 聚焦360（YouTube 頻道，轉述 Jeremy Utley 專訪 EO 的內容） | 9:35（575s）（口播稿 5:15） | [📄 note](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) · [📝 逐字稿](transcripts/20261128_聚焦360_AI讓大多數人創造力反而下降_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.txt) · [🔊 opus](audio/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.opus) · [🔊 m4a](audio/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.m4a) · [🔊 mp3](audio/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.mp3) |
 | 2026-11-14 | [The Brain Doctor That Figured Out The Cause Of Dementia - Dr. David Perlmutter — 阿茲海默症的主因不是斑塊而是代謝：大腦免疫 M2→M1 轉向 / 五大生活因子 / APOE4 是傾向非命運 / 1953 糖配給研究 −40% / 40Hz 光音 / Cochrane 否定 beta-amyloid 藥物](人物訪談/20261114_DavidPerlmutter_失智可預防.md) | Dr. David Perlmutter（Emory 大學醫學院營養學教授、board-certified 神經科醫師、《Brainwash》《Brain Defenders》作者）× 主持 Steven Bartlett（The Diary Of A CEO）| 1:55:45（6945s）（口播稿 3:01）| [📄 note](人物訪談/20261114_DavidPerlmutter_失智可預防.md) · [📝 逐字稿](transcripts/20261114_DavidPerlmutter_失智可預防_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261114_DavidPerlmutter_失智可預防_口播稿.txt) · [🔊 opus](audio/20261114_DavidPerlmutter_失智可預防_口播稿.opus) · [🔊 m4a](audio/20261114_DavidPerlmutter_失智可預防_口播稿.m4a) · [🔊 mp3](audio/20261114_DavidPerlmutter_失智可預防_口播稿.mp3) |
 | 2026-10-19 | [The Deathbed Doctor: Weeks Before Death, Patients Start Having Visions! — 1,500 位臨終者的 30 年研究 / 臨終異象近 90% + 譫妄排除法 / 實證排序 vs 醫學生預期 / 80% 想在家死 vs 30% 實際 / 六張手寫卡片 / 兒童的安靜勇氣](人物訪談/20261019_ChristopherKerr_DeathbedVisions.md) | Dr. Christopher Kerr（安寧病房醫師、神經生物學博士）× 主持 Steven Bartlett（The Diary Of A CEO）| 1:23:26（5006s）（口播稿 4:03）| [📄 note](人物訪談/20261019_ChristopherKerr_DeathbedVisions.md) · [📝 逐字稿](transcripts/20261019_ChristopherKerr_DeathbedVisions_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261019_ChristopherKerr_DeathbedVisions_口播稿.txt) · [🔊 opus](audio/20261019_ChristopherKerr_DeathbedVisions_口播稿.opus) · [🔊 m4a](audio/20261019_ChristopherKerr_DeathbedVisions_口播稿.m4a) · [🔊 mp3](audio/20261019_ChristopherKerr_DeathbedVisions_口播稿.mp3) |
 | 2026-10-15 | [No.1 Neuroscientist Reveals How To Unlock Superhuman Focus & Perfect Memory! / 多工切換成本實驗 / 專注力是可訓練能力 / 睡眠基礎 / 手機鎖箱與灰階實驗 / 變動獎勵與吃角子老虎機 / 焦點衝刺 5 步驟 / Chronotypes / Strategic Automaticity 與招募信 / Kahneman 認知捷徑 / Priming 你的幸運](人物訪談/20261015_SaharYousef_UnlockFocusPerfectMemory.md) | Dr. Sahar Yousef（UC Berkeley 認知神經科學家）× 主持 Steven Bartlett（The Diary Of A CEO）| 2:16:04（8164s）（口播稿 4:52）| [📄 note](人物訪談/20261015_SaharYousef_UnlockFocusPerfectMemory.md) · [📝 逐字稿](transcripts/20261015_SaharYousef_UnlockFocusPerfectMemory_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261015_SaharYousef_UnlockFocusPerfectMemory_口播稿.txt) · [🔊 opus](audio/20261015_SaharYousef_UnlockFocusPerfectMemory_口播稿.opus) · [🔊 m4a](audio/20261015_SaharYousef_UnlockFocusPerfectMemory_口播稿.m4a) · [🔊 mp3](audio/20261015_SaharYousef_UnlockFocusPerfectMemory_口播稿.mp3) |
@@ -231,8 +234,9 @@
 - 2026-07-01 | [AI Scientist: 99.9% Chance Super Intelligence Wipes Us Out By 2030 — Dr. Roman Yampolskiy](人物訪談/20260701_AI_DecodedGenius_AI99PercentExtinctionRisk.md) · Dr. Roman Yampolskiy（University of Louisville AI 安全研究者、《AI: Unexplainable, Unpredictable, Uncontrollable》作者） × Decoded Genius · 53 分 23 秒｜99.9% 滅絕機率 = 控制不可能的數學下界 + 15 年 controllability 研究 + Oppenheimer Moment + 模擬假說 + 最後一句 "Told you so"
 - 2026-07-18 | [人類並不孤單：科學家發現身邊正隱藏著一個平行文明⋯⋯鸚鵡 Alex 30 年研究、鳥類智慧與意識的兩條平行進化線](人物訪談/20260718_自說自話的總裁_人類並不孤單.md) · 自說自話的總裁 · 31 分 15 秒（1875s）｜Whisper `base` 中文聽寫 + Pepperberg Alex 30 年研究 + 微型麥克風田野觀察 signature calls
 
-### 🧠 **AI / LLM 學術與方法論**（70 支）
+### 🧠 **AI / LLM 學術與方法論**（71 支）
 
+- 2026-11-28 | [AI 讓大多數人創造力反而下降了，史丹佛教授找到原因｜Jeremy Utley](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) · 聚焦360（YouTube 頻道，轉述 Jeremy Utley 專訪 EO 的內容） · 9:35（575s）｜AI 快 25% / 品質提升 40% 但不到 10% 工作者拿到實質生產力（實現差距）+ AI 沒有讓大多數人更有創意，部分人反而更差 + 把 AI 當「工具」vs 當「隊友」+ 讓 AI 反過來問你問題的提示詞 + 45 分鐘做出自然語言工具、每年替 430 座公園省下 7,000 天
 - 2026-08-31 | [AI 黃金時代 + Klarna 案例 + 開源 AI 雙面刃 — 從 Adam Smith 看不見的手到 David Sinclair 的 AI 革命](人物訪談/20260831_TheDiaryOfACEO_DavidFriedberg_USEmpireDecliningSocialism.md) · David Friedberg（白宮科技顧問 PCAST / All-In Podcast 共同主持人）· 主持 Steven Bartlett · 2:04:50（7490s）（口播稿 4:50）｜AI 是當代最重要議題 + 開源 AI 讓新億萬富翁從零崛起 + 10 年內下載開源 AI 變億萬富翁 + Klarna 證明 AI 不會讓就業總量下滑 + Elon / Sam Altman / Ray Dalio 對 AI 價值的不同觀點
 - 2026-08-26 | [How to Understand the Next Wave of AI Before Everyone Else — Tibo Interview — OpenAI Codex 設計哲學 + Ultra-fast inference 解鎖新型態應用 + recursive self-improvement 系統層迭代](人物訪談/20260826_Tibo_NextWaveOfAIBeforeEveryoneElse.md) · Tibo（Thibault Sottiaux，OpenAI Codex 團隊 Technical Staff，前 Google DeepMind）· 主持 Matthew Berman（Forward Future 作者）· 44:28（2668s，44 分鐘 podcast 訪談）（口播稿 4:07）｜DeepMind vs OpenAI 文化對比 + bottom-up empowering × bias to ship + Codex×ChatGPT 合併設計（同一底層模型 + 同一 harness + 不預設標籤）+ 14x tokens/sec Ultra-fast 解鎖「flow 中保持注意力」+ 非文字互動（共享畫布 + real-time prototype steer）+ 瓶頸從 LLM 移到 network / tool call 層 + recursive self-improvement 真實樣貌（最強模型優化 inference stack / CUDA kernel / 產品流程整套系統迭代，不是「模型訓練模型」）+ Sam Altman 暫停 frontier RL 訓練（safety team 標準程序）+ Anthropic 開放態度 + OpenAI 差異化在「為全世界打造」使命感 + 16 章節 + 16 概念表 + 16 金句 · en-orig 自動字幕 · Chinese (Mandarin)_Soft_Girl · Bar 2 0.00/1K · Bar 3 9.73%
 - 2026-07-13 | [LIVE: The /wayfinder Demo — Wayfinder 把模糊需求轉成結構化 ticket graph 的 AI skill](技術講座/20260713_MattPocock_WayfinderDemo.md) · Matt Pocock（AI Hero 創辦人 / Skills For Real Engineers）· 1 小時 14 分 40 秒（4480s）｜Live demo + Grill Me 進化版 + 預規格階段 + 9 個 subtasks + 多 sessions 平行 + Decision vs Implementation tickets + CVM local desktop 架構決策
@@ -456,6 +460,7 @@
 <a id="by-speaker"></a>
 ## 👥 按講者
 
+- **聚焦360（YouTube 頻道，轉述 Jeremy Utley 專訪 EO 的內容）** · 2026-11-28 | [AI 讓大多數人創造力反而下降了，史丹佛教授找到原因｜Jeremy Utley](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) · 9:35（575s） · 中文旁白+英文原聲（逐字核對 EO 原片） · xiaotian_clone_v1 · Bar 1 1663 chars / Bar 2 0.00/1K / Bar 3 8.83%
 - **Dr. David Perlmutter（Emory 大學醫學院營養學教授、board-certified 神經科醫師、《Brainwash》《Brain Defenders》作者）** · 2026-11-14 | [The Brain Doctor That Figured Out The Cause Of Dementia - Dr. David Perlmutter — DOAC 訪談](人物訪談/20261114_DavidPerlmutter_失智可預防.md) · 1:55:45（6945s）｜失智症是代謝與腦部免疫疾病 + M2→M1 微膠細胞轉向 + APOE4 風險數字 + 五大生活因子 + 1953 糖配給研究 + 40Hz 光音 + Cochrane 分析
 - **Steven Bartlett（The Diary Of A CEO 主持 / 連續創業家 / Social Chain 共同創辦人 / 投資 Flying Tiger Copenhagen 等）** · 2026-11-14 | [The Brain Doctor That Figured Out The Cause Of Dementia - Dr. David Perlmutter — DOAC 訪談](人物訪談/20261114_DavidPerlmutter_失智可預防.md) · 1:55:45（6945s）｜主持 Dr. David Perlmutter 訪談，橫跨失智症上游機理、生活方式介入、睡眠與飲食、腸道菌群、腦外傷與新興療法
 - **Steve Eisman（做空次級房貸的著名投資人、《大空頭》原型、主持投資 podcast）** · 2026-11-23 | [The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! — 預言 2008 崩盤的人警告：AI 泡沫若兩家倒閉美國隔天衰退 + Nvidia 七成營收集中五客戶 + 資訊科技佔標普 500 四成（史上最大）+ 誘因永遠凌駕倫理 + 加密貨幣論述與資產反向而行 + 買房不如租屋 + 普通人唯一解：標普 500 指數基金](財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) · 1:33:59（5639s）· en-orig JSON3 + 繁中翻譯 · xiaotian_clone_v1 · Bar 1 1790 chars / Bar 2 0.00/1K / Bar 3 9.08%
@@ -601,8 +606,8 @@
 - 🎙️ **人物訪談**（19 支）→ [完整列表](人物訪談/README.md)
 - 🌐 **國際局勢**（5 支）→ [完整列表](國際局勢/README.md)
 - 💰 **財經分析**（6 支）→ [完整列表](財經分析/README.md)
-- 🛠️ **技術講座**（68 支）→ [完整列表](技術講座/README.md)
+- 🛠️ **技術講座**（69 支）→ [完整列表](技術講座/README.md)
 
 ---
 
-*最後更新：2026-11-24 | 由 [Ryo](https://github.com/travisebill) 自動維護 · 共 209 支內容*
+*最後更新：2026-11-29 | 由 [Ryo](https://github.com/travisebill) 自動維護 · 共 210 支內容*
