@@ -356,8 +356,8 @@
             <button @click="toggleExpand(video.id)" class="secondary outline" style="padding:0.3rem 0.7rem; font-size:0.85rem;" x-text="expanded[video.id] ? '🔼 收合內容' : '📖 展開內容'"></button>
             <a :href="video.note_github_url" target="_blank" role="button" class="secondary outline" style="padding:0.3rem 0.7rem; font-size:0.85rem;" title="在 GitHub 開啟原始 markdown">🔗 GitHub</a>
             <a x-show="video.video_url" :href="video.video_url" target="_blank" role="button" class="secondary outline" style="padding:0.3rem 0.7rem; font-size:0.85rem;">▶️ YouTube</a>
-            <!-- EO 原片（英文原版影片）— 只在有 eo_original_url 時顯示 -->
-            <a x-show="video.eo_original_url" :href="video.eo_original_url" target="_blank" role="button" class="secondary outline" style="padding:0.3rem 0.7rem; font-size:0.85rem;">🌐 EO 原片</a>
+            <!-- 原始來源影片（中文改編片的原片）— 只在有 original_video_url 時顯示 -->
+            <a x-show="video.original_video_url" :href="video.original_video_url" target="_blank" role="button" class="secondary outline" style="padding:0.3rem 0.7rem; font-size:0.85rem;">🌐 原始來源影片</a>
           </footer>
 
           <!-- Inline Expand Panel (mobile: inline, tablet/desktop: fullscreen modal via CSS) -->
