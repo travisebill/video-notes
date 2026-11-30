@@ -1,284 +1,276 @@
-[0:00:00] where I have to start with them is how
-[0:00:01] do you work with AI? The research I'm
-[0:00:03] familiar with suggests that while on the
-[0:00:04] one hand AI makes people 25% faster and
-[0:00:06] 12% more work and 40% better quality.
-[0:00:08] It's also true that less than 10% of
+# 逐字稿（繁體中文）｜聚焦360 中文改編版：Jeremy Utley × AI 創造力
+
+> **影片**：https://youtu.be/NXABNSy144E（聚焦360 中文改編版）
+> **EO 原片（英文原聲來源）**：https://www.youtube.com/watch?v=wv779vmyPVY
+> **結構**：以 EO 原片英文原聲為主軸（8 段、372s），聚焦360 中文旁白插入 8 處（154s），片尾另有頻道 CTA 一段；開場 0:00–0:51 是取自 EO 原片較後段（實現差距／工具與隊友一段）重排而來的冷開場。
+> **語言地圖**：115 段 5 秒窗自動語言判定（不強制語言）— 強制語言的轉寫會在中文旁白上產生假英文、在英文原聲上產生假中文，故不可用。
+> **英文文字**：一律取自 EO 原片字幕 en-orig.json3，逐字未改；英文時間碼來自音軌（寬鬆門檻逐字時鐘 > 預設門檻分段時鐘 > 自動判定窗時鐘）。
+> **中文文字**：只保留音軌實際說出的中文旁白；已發布稿僅在獨立轉寫（自動語言判定）重現其字句時採用，zh-mode 對英文原聲的「翻譯」冒充逐字稿者一律剔除。
+[0:00:00] do you work with AI? The research I'm
+[0:00:00] familiar with suggests that while on the
+[0:00:02] one hand AI makes people 25% faster and
+[0:00:05] 12% more work and 40% better quality.
+[0:00:07] It's also true that less than 10% of
 [0:00:10] working professionals are driving
 [0:00:11] meaningful productivity gains from
 [0:00:12] collaboration with AI. To me there's
 [0:00:14] this enormous gap. I call it the
-[0:00:15] realization gap. We conducted studies
+[0:00:17] realization gap. We conducted studies
 [0:00:17] both in Europe and in the United States.
-[0:00:19] And what we found is surprisingly AI
-[0:00:21] didn't help most people be more
+[0:00:17] And what we found is surprisingly AI
+[0:00:20] didn't help most people be more
 [0:00:21] creative. In fact, in many cases the
 [0:00:23] people that we studied, AI made them
 [0:00:25] less creative. And as we started digging
-[0:00:26] into the research, we were surprised and
-[0:00:27] looked at the data we were confused
-[0:00:29] because you think AI should make people
-[0:00:30] more creative, not less. And we studied
-[0:00:32] the underperformers and then we studied
-[0:00:34] the outperformers. And what we found is
-[0:00:36] the outperformers had a fundamentally
-[0:00:37] different orientation towards AI than
-[0:00:40] the underperformers did. Whereas the
-[0:00:41] underperformers treated AI like a tool,
-[0:00:43] the outperformers treated AI like a
-[0:00:45] teammate. And shifting your orientation
-[0:00:47] from tool to teammate changes everything
-[0:00:49] about the kinds of outcomes that you can
-[0:00:51] achieve working with generative AI. A
-[0:00:51] 他是 Jeremy Utley，
+[0:00:26] more creative, not less. And we studied
+[0:00:27] the underperformers and then we studied
+[0:00:29] the outperformers. And what we found is
+[0:00:31] the outperformers had a fundamentally
+[0:00:34] different orientation towards AI than
+[0:00:35] the underperformers did. Whereas the
+[0:00:38] underperformers treated AI like a tool,
+[0:00:40] the outperformers treated AI like a
+[0:00:43] teammate. And shifting your orientation
+[0:00:45] from tool to teammate changes everything
+[0:00:47] about the kinds of outcomes that you can
+[0:00:49] achieve working with generative AI. A
+[0:00:50] 他是 Jeremy Utley，
 [0:00:52] 史丹佛大學創意與 AI 的兼任教授。
 [0:00:54] 在這場與 EO 的對話中，
 [0:00:56] 他深入剖析了為什麼大多數人用 AI 只得到平庸的結果，
 [0:01:00] 並分享了一個初期簡單、卻足以改變一切的思維轉換，
-[0:01:02] 他帶來了研究與真實案例，
-[0:01:03] 以及一套任何人都能用的實用框架，
-[0:01:05] 今天就能開始。
-[0:01:07] 厄特利一開始先坦白了一件事：
-[0:01:09] 他一直很嫉妒邱吉爾，
-[0:01:11] 不是因為他的政治成就，
-[0:01:13] 而是因為他的助理。
-[0:01:14] 邱吉爾可以泡在浴缸裡
-[0:01:16] 口述一篇全國演說，
-[0:01:17] 而一個理解他語氣和意圖的人
-[0:01:18] 會把它寫成演講稿。
-[0:01:20] 厄特利說這種個人 AI 助理，
-[0:01:22] 現在每個人都能擁有。
-[0:01:24] 但問題來了，大多數人不知道如何釋放這股潛力。
-[0:01:25] saying, "Distinguished ladies and
-[0:01:26] gentlemen, don't call them
-[0:01:28] distinguished. They're not just, this is
-[0:01:29] the Gary Oldman version, they're not
-[0:01:31] distinguished, you know, dear ladies and
-[0:01:33] gentlemen, we have gathered together.
-[0:01:34] Get to the point, you know, and I'm
-[0:01:36] watching this going, I would give
-[0:01:39] anything to have an assistant who
-[0:01:40] understood my context and my voice and
-[0:01:42] my intent well enough that I could sit
-[0:01:44] in the bath and they could write my
-[0:01:45] speech. Now, the poorest villager in
-[0:01:47] PaloAlto can have what only Winston
-[0:01:49] Churchill used to have, which is an
-[0:01:52] assistant that has my context and my
-[0:01:53] voice and my intent available to me so
-[0:02:00] 但問題來了，大多數人不知道如何釋放這股潛力。
-[0:02:04] 厄特利說問題出在最基本的互動方式，也就是提問。
-[0:02:10] 我們大多數人都在向 AI 要答案。
-[0:02:13] 厄特利說你應該反過來讓 AI 來問你問題。
-[0:02:26] AI 奇怪地可以教你使用它自己。
-[0:02:28] 如果你想問，
-[0:02:30] 去你選用的語言模型，然後只說：
-[0:02:32] 嘿，你是一名 AI 專家，
-[0:02:34] 我很樂意聽取你的協助，
-[0:02:35] 和你一起討論，幫助我找出
-[0:02:37] 我最能在生活中運用 AI 的方式。
-[0:02:39] 作為一名 AI 專家，
-[0:02:41] 請你每次問我一個問題，
-[0:02:42] 直到你對我的工作流程與職責
-[0:02:44] 已經有足夠的脈絡，
-[0:02:45] 關於我的 KPI 與目標，
-[0:02:46] 讓你能提出明確的建議，
-[0:02:48] 以及非顯而易見的建議，
-[0:02:50] 說明我該如何在工作中運用 AI。
-[0:02:53] and KPIs and objectives that you could
-[0:02:55] make to obvious recommendations and two
+[0:01:04] 他帶來了研究與真實案例，
+[0:01:06] 以及一套任何人都能用的實用框架，
+[0:01:08] 今天就能開始。
+[0:01:10] 厄特利一開始先坦白了一件事：
+[0:01:12] 他一直很嫉妒邱吉爾，
+[0:01:14] 不是因為他的政治成就，
+[0:01:14] 邱吉爾可以泡在浴缸裡。
+[0:01:16] 而是因為他的助理。
+[0:01:18] 口述一篇全國演說，
+[0:01:20] 而一個理解他語氣和意圖的人。
+[0:01:22] 會把它寫成演講稿。
+[0:01:24] 厄特利說這種個人 AI 助理，
+[0:01:26] 現在每個人都能擁有。
+[0:01:30] gentlemen, we have gathered together.
+[0:01:31] Get to the point, you know, and I'm
+[0:01:33] watching this going, I would give
+[0:01:35] anything to have an assistant who
+[0:01:37] understood my context and my voice and
+[0:01:39] my intent well enough that I could sit
+[0:01:41] in the bath and they could write my
+[0:01:42] speech. Now, the poorest villager in
+[0:01:46] PaloAlto can have what only Winston
+[0:01:47] Churchill used to have, which is an
+[0:01:49] assistant that has my context and my
+[0:01:51] voice and my intent available to me so
+[0:01:54] that when I'm in the bathtub, I can be
+[0:01:55] 但問題來了，大多數人不知道如何釋放這股潛力。
+[0:01:56] dictating my address. That is absolutely
+[0:01:58] technically possible today.
+[0:01:59] 厄特利說問題出在最基本的互動方式，也就是提問。
+[0:02:03] 我們大多數人都在向 AI 要答案。
+[0:02:06] 厄特利說你應該反過來讓 AI 來問你問題。
+[0:02:15] So, you see what I did there? I asked AI
+[0:02:17] for how to ask AI my question. But you
+[0:02:19] can use AI to use AI, which is you
+[0:02:22] couldn't use Excel to use Excel.
+[0:02:24] PowerPoint can't teach you how to use
+[0:02:25] PowerPoint. Email can't teach you how to
+[0:02:27] use email. AI strangely can teach you
+[0:02:30] how to use itself. If you think to ask,
+[0:02:31] go to your language model of choice and
+[0:02:33] just say the following. Hey, you're an
+[0:02:36] AI expert. I would love your help and a
+[0:02:39] consultation with you to help me figure
+[0:02:41] out where I can best leverage AI in my
+[0:02:44] life. As an AI expert, would you please
+[0:02:47] ask me questions, one question at a
+[0:02:48] time, until you have enough context
+[0:02:50] about my workflows and responsibilities
+[0:02:52] and KPIs and objectives that you could
+[0:02:54] make to obvious recommendations and two
 [0:02:58] nonobvious recommendations for how I
-[0:03:00] could leverage AI in my work. You will
-[0:03:03] have one of the most enlightening and
+[0:02:59] could leverage AI in my work. You will
+[0:03:02] have one of the most enlightening and
 [0:03:04] illuminating conversations you've ever
+[0:03:05] 這不只是理論而已，有厄特利親眼見過非技術背景的人，僅靠基礎 AI 培訓就達成了非凡的成果。
 [0:03:05] had. And it's all because of AI's
-[0:03:08] ability to evaluate its own work. What
-[0:03:09] I've seen is non-technical employees are
-[0:03:09] 這位管理員用了這套方法，
+[0:03:07] ability to evaluate its own work. What
 [0:03:10] 打造出了驚人的成果。
-[0:03:13] 美國國家公園管理局打給我，
-[0:03:17] 問我願不願意替一批偏遠地區的巡護員開一堂訓練課。
-[0:03:18] 最後他們聚集了約六十位偏遠巡護員與設施管理員，
-[0:03:20] 我用 Zoom 花幾個小時，教大家與 AI 協作的基本功。
-[0:03:21] 那一堂課有一位名叫 Adam Rhymer 的先生，
-[0:03:23] example. The National Park Service
-[0:03:25] called me and asked me if I would
-[0:03:27] conduct a training program for a bunch
+[0:03:13] 他講了一位國家公園管理局設施管理員的故事，
+[0:03:16] 這位管理員用了這套方法，
+[0:03:25] example. The National Park Service
+[0:03:26] called me and asked me if I would
+[0:03:28] conduct a training program for a bunch
 [0:03:29] of backcountry rangers. So, they
-[0:03:31] gathered a group of about 60 backcountry
+[0:03:32] gathered a group of about 60 backcountry
 [0:03:34] rangers and facilities managers into a
 [0:03:37] training session. And I spent a couple
-[0:03:39] of hours over Zoom teaching folks the
-[0:03:42] basics of collaborating with AI. One of
-[0:03:45] the people in that session was a
-[0:03:47] gentleman named Adam Rhymer who works at
-[0:03:49] Glen Canyon National Park. And one of
-[0:03:51] the things I say is you should focus on
-[0:03:51] 他在 Glen Canyon 國家公園工作。
-[0:03:53] 而我常說的一句話是：你該把注意力放在
-[0:03:54] 那些你最不想做的工作上。
-[0:03:57] 然後亞當說：如果我必須更換旅舍的地毯磚，
-[0:03:59] 我就得填完這一整套文書，
-[0:04:00] 所以更換一塊地毯磚
-[0:04:03] 有時得花上兩三天的時間。
-[0:04:04] 然後他就想，能不能讓 AI 幫我寫那些文書？
-[0:04:06] 然後在 45 分鐘內，
-[0:04:08] 他建立了一套自然語言的工具，
-[0:04:11] 讓他每天省下兩天的工作。
-[0:04:13] 有人取得那套工具的使用權，
-[0:04:16] 並把它分享給其他公園，
-[0:04:17] 整個服務系統裡大約有 430 座公園。
-[0:04:19] 美國國家公園管理局估計，
-[0:04:22] 亞當在 45 分鐘內打造的這個工具，
-[0:04:23] 今年將為整個體系省下 7,000 天的人工勞工。
-[0:04:25] 這是一般專業人士即使完全沒有技術能力也能造成的影響，
-[0:04:29] 只要他們願意接受
-[0:04:34] 最基礎的訓練。
-[0:04:36] 人們想學 AI，
-[0:04:40] 想知道 AI 怎麼改變他們的事業，
-[0:04:41] 但他們缺的是最基本的語言。
-[0:04:45] 所以當很多組織問我要怎麼跟 AI 合作來改造事業時，
-[0:04:48] 我的起點只能是：你現在是怎麼跟 AI 合作的？
-[0:04:49] 厄特利熟悉的研究指出，
+[0:03:38] of hours over Zoom teaching folks the
+[0:03:41] basics of collaborating with AI. One of
+[0:03:44] the people in that session was a
+[0:03:46] gentleman named Adam Rhymer who works at
+[0:03:48] Glen Canyon National Park. And one of
+[0:03:50] the things I say is you should focus on
+[0:03:52] parts of your work that you dread, parts
+[0:03:53] of your work that you don't enjoy, that
+[0:03:54] you think, h I have to do this again.
+[0:03:55] And Adam said, if I have to replace the
+[0:03:58] carpet tiles in the lodge, I have to
+[0:04:00] fill out all of this paperwork. And so
+[0:04:01] to replace a carpet tile will sometimes
+[0:04:03] take 2 or 3 days of paperwork. Then he
+[0:04:06] thought, could AI help me write that
+[0:04:08] paperwork? And in 45 minutes, he built a
+[0:04:11] tool with natural language that saves
+[0:04:15] him two days of work. Every day he makes
+[0:04:15] a statement of work. And then listen to
+[0:04:16] this. Someone got access to that tool
+[0:04:18] and shared it across the other parks.
+[0:04:20] There's about 430 parks in the service.
+[0:04:22] The National Park Service is estimating
+[0:04:24] that the tool that Adam built in 45
+[0:04:25] minutes is going to save the service
+[0:04:26] 7,000 days of human labor this year.
+[0:04:29] That's the kind of impact that normal
+[0:04:33] professionals can have even without any
+[0:04:35] 這是一般專業人士即使完全沒有技術能力也能造成的影響。
+[0:04:35] technical ability if only they're given
+[0:04:36] 只要他們願意接受最基礎的訓練。
+[0:04:37] very basic foundational
+[0:04:38] training. People are wanting to learn AI
+[0:04:40] 亞當在 45 分鐘內打造的這個工具，
+[0:04:41] 今年將為整個體系省下 7,000 天的人工勞工。
+[0:04:45] 那為什麼沒有更多人能達到這樣的成果？
+[0:04:47] 厄特利說關鍵在於一件事。
+[0:04:49] 你如何看待 AI？
 [0:04:51] 當他的團隊研究了表現不佳和表現優異的人之後，
 [0:04:54] 他們發現了一個關鍵差異：一旦你開始把 AI 當成隊友，
-[0:04:56] simple example is what do you do when it
-[0:04:58] gives you mediocre results? If it's a
+[0:05:00] simple example is what do you do when it
+[0:05:00] gives you mediocre results? If it's a
 [0:05:03] tool, you get a mediocre result and then
 [0:05:06] maybe you improve it or maybe you say,
 [0:05:08] "Ah, it's no good at doing that." If
-[0:05:11] it's a teammate who's given you a
+[0:05:10] it's a teammate who's given you a
 [0:05:13] mediocre results, think about the last
-[0:05:15] teammate who gave you work product that
-[0:05:18] wasn't sufficient. You gave them
-[0:05:18] 全新的應用場景就會出現，而且是大多數人從來沒想過的。
-[0:05:47] 一個簡單的例子：當 AI 給你平庸的結果時，你會怎麼做？
-[0:05:49] 如果它是工具，你就拿到一個平庸的結果，然後可能自己改一改，
-[0:05:50] 或者你會說：「啊，它根本不擅長做這件事。」
-[0:05:52] difficult conversation coming up with a
-[0:05:54] coworker." Did you know you could
-[0:05:56] leverage a large language model to
+[0:05:14] teammate who gave you work product that
+[0:05:16] wasn't sufficient. You gave them
+[0:05:17] feedback. You gave them coaching. You
+[0:05:19] gave them mentorship. You helped them
+[0:05:21] improve it. And so what we found is the
+[0:05:24] people who treat AI like a teammate,
+[0:05:25] coach it and give it feedback and
+[0:05:28] importantly get it to ask them
+[0:05:30] questions. The fundamental orientation a
+[0:05:32] lot of people take towards AI is I'm the
+[0:05:34] question asker. AI is the answer giver.
+[0:05:37] But if you think about AI like a
+[0:05:39] teammate, you say, "Hey, what are 10
+[0:05:41] questions I should ask about this?" Or,
+[0:05:45] 全新的應用場景就會出現，而且是大多數人從來沒想過的。
+[0:05:49] 厄特利舉了一個很厲害的例子，
+[0:05:51] 為一場困難的對話做準備：
 [0:05:58] roleplay that conversation? You can get
-[0:06:00] an AI to interview you about your
-[0:06:02] conversation partner and then construct
-[0:06:04] a psychological profile of your
-[0:06:05] conversation partner and then play the
-[0:06:07] role of your conversation partner in a
-[0:06:09] role play and then give you feedback
-[0:06:11] from the perspective of your
-[0:06:12] conversation partner on how you approach
-[0:06:14] the
-[0:06:15] conversation. That's something you can
-[0:06:17] do today. And there are many things like
-[0:06:17] 但如果它是被你當成隊友、卻給了你平庸結果的隊友呢？
-[0:06:21] 想想上一位交給你不夠好的作品的隊友。
-[0:06:24] 你會給他回饋、你會指導他、你會帶他，
-[0:06:26] 你會幫他變得更好。
-[0:06:28] 厄特利舉了一個很厲害的例子，
-[0:06:30] 為一場困難的對話做準備：
-[0:06:32] 你知道嗎？你可以用大型語言模型來演練那場對話。
-[0:06:35] inspiration?" And of course, as only a
-[0:06:37] hip-hop artist could do, he dropped a
-[0:06:40] bar. He said, "Inspiration's a
-[0:06:42] discipline."
-[0:06:43] And I realized in that moment for these
-[0:06:47] students, it's not even on their radar
-[0:06:47] 你可以讓 AI 訪問你、關於你那位對話對象的狀況，
-[0:06:50] 然後建立一份對方的心理側寫，
-[0:06:53] 再由 AI 扮成你的對話對象跟你進行角色扮演，
-[0:06:55] 最後從對方的角度，回饋你該如何面對這場對話。
-[0:06:57] 這些事今天就能做。
-[0:06:59] 但即使有了正確的心態和正確的技巧，
-[0:07:02] 厄特利說仍然缺少一個關鍵要素。
-[0:07:03] 每個人都能用同一個 ChatGPT，
-[0:07:05] 那到底是什麼區分了獲得卓越產出的人
-[0:07:07] 和只得到平庸結果的人？
-[0:07:09] 他從一個意想不到的人身上找到了答案——
-[0:07:11] 一位葛萊美獎多次得獎的嘻哈歌手 LeCrae。
-[0:07:12] 但我所知道最有創意的人，
-[0:07:13] 是有紀律地培養自己思考的養分，
-[0:07:14] And what do I bring to the model?
-[0:07:16] Certainly, I bring technique, but I also
-[0:07:19] bring my experience. I bring my
-[0:07:22] perspective. I bring all the inspiration
-[0:07:25] I've gleaned from the world. That's what
-[0:07:27] 差別就在於你帶進去的東西。
-[0:07:27] gets a user a differential output from a
-[0:07:28] 那我帶進模型的是什麼？
-[0:07:30] 當然是技巧，
-[0:07:31] 但我也帶進我的經驗、我的觀點，
-[0:07:33] 還有我從這個世界汲取的所有靈感。
-[0:07:36] 這才是使用者能從模型拿到差異化輸出的關鍵。
-[0:07:37] 所以方法很清楚了：
-[0:07:38] 把 AI 當隊友，
-[0:07:41] her teacher asked, "What is creativity?"
-[0:07:42] and she put a post-it note up on the
-[0:07:43] board that says, "Creativity is doing
-[0:07:44] more than the first thing you think
-[0:07:45] of." And that's my favorite definition
-[0:07:47] because it speaks to a profound
-[0:07:48] cognitive bias that we hold. It's been
-[0:07:49] called functional fixedness. It's been
-[0:07:50] called the Einsteining effect. But the
-[0:07:51] basic premise is humans tend to fixate
-[0:07:53] on an early solution and be satisfied.
-[0:07:55] Herbert Simon called it satisficing. But
-[0:07:56] it's the idea that if we get to good
-[0:07:57] enough, it's enough. And that's why I
-[0:07:58] love that seventh grader's definition.
-[0:07:59] Creativity is doing more than the first
-[0:08:00] thing you think of. It's pushing past
-[0:08:01] good enough. Is the definition of
-[0:08:02] creativity changing in the age of AI? I
-[0:08:04] don't think so. The reality is with AI,
-[0:08:06] it's now easier than ever to get good
-[0:08:07] enough. If your goal is world class, if
-[0:08:08] your goal is exceptional, then what you
-[0:08:09] want to be prompting for is actually
-[0:08:10] volume and variation. And that takes
-[0:08:12] time. It takes time to not only read
-[0:08:14] through it, but to sort it and to
-[0:08:14] process it. But fundamentally, the
-[0:08:16] definition of creativity doesn't change
-[0:08:17] in the age of AI. It's just that the
-[0:08:18] human's ability or inability to arrive
-[0:08:19] at a creative state is affected not only
-[0:08:21] by the technology but also by their
-[0:08:22] stated or unstated objectives in
-[0:08:24] collaborating with it. Creators don't
-[0:08:25] need to be afraid of AI. Creators need
-[0:08:26] to dive in. They need to lean in.
-[0:08:27] Creators are about to be unleashed in a
-[0:08:29] way they've never been unleashed before.
-[0:08:30] The only correct answer to the question
-[0:08:31] how do you use AI is I don't I don't use
-[0:08:33] AI I work with it. When you start
-[0:08:35] working with AI, it will change
-[0:08:36] everything.
-[0:08:40] 這就是厄特利鍾愛那個七年級學生定義的原因。
-[0:08:42] 「創造力就是做到比你第一個想到的更多。」
-[0:08:44] 它要求你推過「夠好」這條線。
-[0:08:46] 我不認為創造力的定義會改變。
-[0:08:47] 實際上，用 AI 現在比較容易得到「夠好」了。
-[0:08:49] 如果你的目標是世界級，如果你的目標是出色，
-[0:08:51] 那你真正要的是數量與變化，
-[0:08:53] 這需要時間，不只是讀完，
-[0:08:55] 還要篩選、分類與處理。
-[0:08:57] 但基本上，AI 時代並不改變創造力的定義。
-[0:08:59] 創作者不需要害怕 AI。
-[0:09:01] 創作者需要 dive in，需要 lean in。
-[0:09:03] 創作者即將以前所未有的方式被釋放。
-[0:09:05] 關於「你該怎麼用 AI」這個問題，
-[0:09:06] 唯一正確的答案是：我不使用 AI，
-[0:09:08] 我跟它一起工作。
-[0:09:10] 當你開始跟 AI 一起工作，
+[0:05:59] an AI to interview you about your
+[0:06:01] conversation partner and then construct
+[0:06:03] a psychological profile of your
+[0:06:04] conversation partner and then play the
+[0:06:06] role of your conversation partner in a
+[0:06:08] role play and then give you feedback
+[0:06:10] 但即使有了正確的心態和正確的技巧，
+[0:06:10] from the perspective of your
+[0:06:11] conversation partner on how you approach
+[0:06:12] 厄特利說仍然缺少一個關鍵要素。
+[0:06:15] 每個人都能用同一個 ChatGPT，
+[0:06:19] 和只得到平庸結果的人？
+[0:06:21] 他從一個意想不到的人身上找到了答案——。
+[0:06:23] 一位葛萊美獎多次得獎的嘻哈歌手 LeCrae。
+[0:06:26] 但其實有了正確的心態和正確的技巧。
+[0:06:37] inspiration?" And of course, as only a
+[0:06:38] hip-hop artist could do, he dropped a
+[0:06:39] bar. He said, "Inspiration's a
+[0:06:41] discipline."
+[0:06:41] And I realized in that moment for these
+[0:06:44] students, it's not even on their radar
+[0:06:47] as a tool, let alone a routine part of
+[0:06:50] their life. But the most wildly creative
+[0:06:52] individuals I know are disciplined about
+[0:06:56] cultivating the inputs to their thinking
+[0:06:58] because they know it affects the outputs
+[0:06:59] of their thinking. And so even in
+[0:07:01] regards to AI, I push people, what is
+[0:07:04] the inspiration you're bringing to the
+[0:07:06] model? Everybody has the same access to
+[0:07:08] the same chat GPT. How do I get a
+[0:07:10] different output than you do? It's
+[0:07:12] because of what I bring to the model.
+[0:07:13] And what do I bring to the model?
+[0:07:15] Certainly, I bring technique, but I also
+[0:07:18] bring my experience. I bring my
+[0:07:20] 差別就在於你帶進去的東西。
+[0:07:20] perspective. I bring all the inspiration
+[0:07:21] 我帶來所有的靈感。
+[0:07:22] 我從世界上爭取。
+[0:07:23] 這才是使用者能從模型拿到差異化輸出的關鍵。
+[0:07:27] 所以方法很清楚了：
+[0:07:28] 把 AI 當隊友，
+[0:07:30] 讓他來問你問題。
+[0:07:31] 並把真正的靈感帶進對話中。
+[0:07:33] 但這些會改變創造力的真正含義嗎？
+[0:07:36] 厄特利說不會。
+[0:07:37] 他最喜歡的定義，來自俄亥俄州的一個七年級學生。
+[0:07:41] 她把一張文件放在對話中。
+[0:07:45] board that says, "Creativity is doing
+[0:07:45] more than the first thing you think
+[0:07:47] of." And that's my favorite definition
+[0:07:49] because it speaks to a profound
+[0:07:51] cognitive bias that we hold. It's been
+[0:07:54] called functional fixedness. It's been
+[0:07:57] called the Einsteining effect. But the
+[0:07:57] basic premise is humans tend to fixate
+[0:08:01] on an early solution and be satisfied.
+[0:08:03] Herbert Simon called it satisficing. But
+[0:08:06] it's the idea that if we get to good
+[0:08:07] enough, it's enough. And that's why I
+[0:08:09] love that seventh grader's definition.
+[0:08:11] Creativity is doing more than the first
+[0:08:12] thing you think of. It's pushing past
+[0:08:14] good enough. Is the definition of
+[0:08:15] creativity changing in the age of AI? I
+[0:08:15] don't think so. The reality is with AI,
+[0:08:18] it's now easier than ever to get good
+[0:08:21] enough. If your goal is world class, if
+[0:08:23] your goal is exceptional, then what you
+[0:08:25] want to be prompting for is actually
+[0:08:26] volume and variation. And that takes
+[0:08:29] time. It takes time to not only read
+[0:08:32] through it, but to sort it and to
+[0:08:34] process it. But fundamentally, the
+[0:08:36] definition of creativity doesn't change
+[0:08:38] in the age of AI. It's just that the
+[0:08:38] collaborating with it. Creators don't
+[0:08:39] need to be afraid of AI. Creators need
+[0:08:41] to dive in. They need to lean in.
+[0:08:43] Creators are about to be unleashed in a
+[0:08:45] way they've never been unleashed before.
+[0:08:47] The only correct answer to the question
+[0:08:49] how do you use AI is I don't I don't use
+[0:08:54] AI I work with it. When you start
+[0:08:56] working with AI, it will change
+[0:08:58] everything.
+[0:08:59] 這就是 Jeremy Utley 的核心訊息。
+[0:09:01] 別再使用 AI，開始與他協作。
+[0:09:05] 讓他來提問，像指導隊友一樣指導他。
+[0:09:08] 把你自己的經驗和靈感帶上桌。
+[0:09:10] AI 讓「夠好」比以往更容易達到。
 [0:09:11] 它會改變一切。
-[0:09:13] 這就是 Jeremy Utley 的核心訊息。
-[0:09:20] 歡迎點擊查看更多
-[0:09:21] 感謝大家看到這裡
-[0:09:23] 如果本期內容對您有所啟發
-[0:09:25] 歡迎點讚收藏支持
-[0:09:27] 您的支持是我們持續創作的最大動力
-[0:09:29] 也請記得訂閱頻道並開啟小鈴鐺
-[0:09:31] 第一時間獲取後續的精彩更新
-[0:09:33] 我們下期再見
+[0:09:13] 但要達到卓越，仍然取決於你自己。
+[0:09:20] 歡迎點擊查看更多。
+[0:09:21] 感謝大家看到這裡。
+[0:09:22] 如果本期內容對您有所啟發。
+[0:09:24] 歡迎點讚收藏支持。
+[0:09:26] 您的支持是我們持續創作的最大動力。
+[0:09:28] 也請記得訂閱頻道並開啟小鈴鐺。
+[0:09:31] 第一時間獲取後續的精彩更新。
+[0:09:33] 我們下期再見。

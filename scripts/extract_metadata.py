@@ -151,6 +151,64 @@ def parse_filename(stem: str) -> dict:
     return {'date': date_iso, 'speaker_slug': speaker, 'title_slug': title, 'lec_num': lec_num}
 
 
+# EO 原片（英文原版影片）的 frontmatter label（2026-11-30 新增）
+# 別名：原片影片 / 原始影片
+_EO_ORIGINAL_URL_LABELS = ['EO 原片', '原片影片', '原始影片']
+
+# EO 原片行的偵測 regex（2026-11-30 新增）
+# 用途：掃 video_url 之前先把這些行排除，確保 EO 原片不會搶走 canonical 影片連結。
+# 要求 label 後面一定要有分隔符（：/:/|｜），避免誤砍正文（例如「原始影片是英文版」）。
+_EO_LINE_RE = re.compile(r'^(?:>\s*)?(?:[-*]\s*)?(?:\*\*)?(?:EO 原片|原片影片|原始影片)(?:\*\*)?\s*[：:|｜]')
+
+
+def strip_eo_original_lines(content: str) -> str:
+    """把 `EO 原片` 相關的 frontmatter 行移除（2026-11-30 新增）
+
+    只餵給 video_url 的 label 掃描用，確保 '影片連結' 的優先權不受影響。
+    """
+    return '\n'.join(
+        line for line in content.split('\n')
+        if not _EO_LINE_RE.match(line.strip())
+    )
+
+
+def extract_labeled_url(content: str, labels: list[str]) -> str | None:
+    """依 label 優先序從 markdown 內容抽出第一個符合的 URL
+
+    2026-11-30 新增（給 `EO 原片` 標籤用，規則跟原本 video_url 的 label 掃描一致）：
+    - label 由上到下依序試，第一個「有抽到 URL」的 label 勝出
+    - 每個 label 試多種 format（SEP 在 ** 內 / SEP 在 ** 外 / 整段 bold / 裸文字）
+    - 值優先取 markdown link [text](url) 的 url，fallback 取第一個 raw URL
+    - 找不到回傳 None
+    """
+    url_from_md_link = re.compile(r'\[([^\]]+)\]\((https?://[^\s\)]+)\)')
+    url_raw = re.compile(r'(https?://[^\s\)]+)')
+    for label in labels:
+        for pattern in [
+            # 寬鬆匹配各種位置
+            rf'(?:>|[> ]?)[ ]?\*\*{re.escape(label)}[：:|｜\*]*\*\*[ ]?([^\n*]+?)(?:\*\*|$)',
+            rf'(?:>|[> ]?)[ ]?\*\*{re.escape(label)}\*\*[：:|｜][ ]?([^\n*]+?)(?:\*\*|$)',
+            rf'(?:>|[> ]?)[ ]?\*\*{re.escape(label)}\*\*[ ]?([^\n*]+?)(?:\*\*|$)',
+            # **label[SEP]URL** （URL 也在 bold 內）
+            rf'\*\*{re.escape(label)}[：:|｜]([^\n*]+?)\*\*',
+            # 裸文字 label（沒用 **）後接 SEP 跟 URL：'> 影片連結：URL' 或 '- 影片網址：URL'
+            rf'(?:>|^|\n)\s*[-*]?\s*{re.escape(label)}\s*[：:|｜]\s*(https?://\S+)',
+        ]:
+            m = re.search(pattern, content, re.MULTILINE)
+            if not m:
+                continue
+            text = m.group(1).strip().rstrip('*').strip()
+            # 優先抽 markdown link [text](url)
+            link_m = url_from_md_link.search(text)
+            if link_m:
+                return link_m.group(2).rstrip(')')
+            # fallback：抽第一個 raw URL
+            url_m = url_raw.search(text)
+            if url_m:
+                return url_m.group(1).rstrip('*)')
+    return None
+
+
 def parse_md_frontmatter(content: str) -> dict:
     """從 .md 內容抽出 metadata blockquote (兩種格式都支援)
 
@@ -181,6 +239,9 @@ def parse_md_frontmatter(content: str) -> dict:
     _VIDEO_URL_LABELS = ['影片連結', '連結', '影片來源', '文章來源', '來源網址', '影片 URL', '影片網址', 'YouTube', '來源', '影片']
     _URL_FROM_MD_LINK = re.compile(r'\[([^\]]+)\]\((https?://[^\s\)]+)\)')
     _URL_RAW = re.compile(r'(https?://[^\s\)]+)')
+    # 2026-11-30：掃 video_url 之前先把 `EO 原片` 相關的行排除，
+    # 確保 EO 原片絕對不會搶走 canonical 影片連結（'影片連結' 優先權不變）
+    _video_scan_content = strip_eo_original_lines(content)
     for _label in _VIDEO_URL_LABELS:
         # SEP 在 ** 內（label 與 SEP 一起 bold）→ `**label[SEP]**` 後接 url
         # SEP 在 ** 外（label 單獨 bold）→ `**label**` + SEP + url
@@ -195,7 +256,7 @@ def parse_md_frontmatter(content: str) -> dict:
             # 裸文字 label（沒用 **）後接 SEP 跟 URL：'> 影片連結：URL' 或 '- 影片網址：URL'
             rf'(?:>|^|\n)\s*[-*]?\s*{re.escape(_label)}\s*[：:|｜]\s*(https?://\S+)',
         ]:
-            m = re.search(_pattern, content, re.MULTILINE)
+            m = re.search(_pattern, _video_scan_content, re.MULTILINE)
             if m:
                 text = m.group(1).strip().rstrip('*').strip()
                 # 優先抽 markdown link [text](url)
@@ -210,6 +271,13 @@ def parse_md_frontmatter(content: str) -> dict:
                     break
         if 'video_url' in md:
             break
+
+    # EO 原片（英文原版影片）— 2026-11-30 新增
+    # 獨立欄位 eo_original_url：跟 canonical video_url 分開，不會互相覆蓋。
+    # 優先序上 '影片連結' 仍優先（EO 掃的是另外一組 label）。
+    _eo_original_url = extract_labeled_url(content, _EO_ORIGINAL_URL_LABELS)
+    if _eo_original_url:
+        md['eo_original_url'] = _eo_original_url
 
     # 影片長度（支援多種格式）
     m = re.search(rf'\*\*影片長度\*\*\s*{SEP}\s*([^\n]+)', content)
@@ -502,6 +570,8 @@ def main():
                 'duration_seconds': fm.get('duration_seconds'),
                 'duration_display': format_duration(fm.get('duration_seconds')),
                 'video_url': fm.get('video_url'),
+                # 2026-11-30 新增：EO 原片（英文原版影片）— 從 frontmatter `**EO 原片**` 解析
+                'eo_original_url': fm.get('eo_original_url'),
                 'lec_num': filename_meta.get('lec_num'),
                 'audio': find_audio_files(base_name),
                 'transcripts': find_transcripts(base_name),

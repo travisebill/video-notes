@@ -15,7 +15,7 @@
       "Stanford CS336"
     ],
     "modules_count": 5,
-    "last_updated": "2026-11-30 01:08:38",
+    "last_updated": "2026-11-30 10:10:24",
     "speakers": [
       "AI 評估與代理系統領域的技術專家",
       "AI 開發領域的技術教學者，經營免費 AI 開發者社群",
@@ -201,6 +201,7 @@
       "duration_seconds": 6945,
       "duration_display": "1:55:45",
       "video_url": "https://youtu.be/FRoQOzZRcpw",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261114_DavidPerlmutter_失智可預防_口播稿.opus",
@@ -233,6 +234,7 @@
       "duration_seconds": 5006,
       "duration_display": "1:23:26",
       "video_url": "https://youtu.be/GlaSnROMqRY",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261019_ChristopherKerr_DeathbedVisions_口播稿.opus",
@@ -265,6 +267,7 @@
       "duration_seconds": 8164,
       "duration_display": "2:16:04",
       "video_url": "https://youtu.be/yePLuwL3FbM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261015_SaharYousef_UnlockFocusPerfectMemory_口播稿.opus",
@@ -297,6 +300,7 @@
       "duration_seconds": 7227,
       "duration_display": "2:00:27",
       "video_url": "https://www.youtube.com/live/MrB2ooU8KI8",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261013_朱學恒_數學喪鐘還是文明悲歌_口播稿.opus",
@@ -329,6 +333,7 @@
       "duration_seconds": 6778,
       "duration_display": "1:52:58",
       "video_url": "https://youtu.be/IkhmdTqSvJw",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261012_EricWeinstein_UFO揭密_口播稿.opus",
@@ -361,6 +366,7 @@
       "duration_seconds": 7411,
       "duration_display": "2:03:31",
       "video_url": "https://www.youtube.com/watch?v=qDzg-xvkeXw",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261008_JeffreyLadish_AI安全吹哨者.opus",
@@ -393,6 +399,7 @@
       "duration_seconds": 9990,
       "duration_display": "2:46:30",
       "video_url": "https://youtu.be/a_GiFiHXJ6g",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260921_RickRubin_TheOnlySkillAI_口播稿.opus",
@@ -425,6 +432,7 @@
       "duration_seconds": 7256,
       "duration_display": "2:00:56",
       "video_url": "https://www.youtube.com/live/VEqKMqAFuQ4?si=-qbwUUeV1OmwDV38",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260919_朱學恆_中國AI蒸餾報告與國民黨立委_口播稿.opus",
@@ -457,6 +465,7 @@
       "duration_seconds": 487,
       "duration_display": "8:07",
       "video_url": "https://youtu.be/_JbDZ2Rj2SA?si=lqTxbzmeKxk2iU9u",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260915_CNN_DarioAmodei_AgentSwarmHumanity_口播稿.opus",
@@ -489,6 +498,7 @@
       "duration_seconds": 7490,
       "duration_display": "2:04:50",
       "video_url": "https://youtu.be/OYg6BTjb90E?si=T9LmYEugj3ST1716",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260831_TheDiaryOfACEO_DavidFriedberg_USEmpireDecliningSocialism_口播稿.opus",
@@ -521,6 +531,7 @@
       "duration_seconds": 2073,
       "duration_display": "34:33",
       "video_url": "https://youtu.be/91CZpaZe12M?si=WneAQPO5ESOtBFtt",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260829_自說自話的總裁_宇宙穿模與黑洞宇宙學_口播稿.opus",
@@ -553,6 +564,7 @@
       "duration_seconds": 2668,
       "duration_display": "44:28",
       "video_url": "https://youtu.be/4qjEgPojjzM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260826_Tibo_NextWaveOfAIBeforeEveryoneElse_口播稿.opus",
@@ -585,6 +597,7 @@
       "duration_seconds": 7904,
       "duration_display": "2:11:44",
       "video_url": "https://youtu.be/Qifsxitq_q4",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260817_BrianGreene_ThreatOfAIConsciousness_口播稿.opus",
@@ -617,6 +630,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/g7AxxkywiFI",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260810_SethGodin_放棄的藝術.opus",
@@ -649,6 +663,7 @@
       "duration_seconds": 697,
       "duration_display": "11:37",
       "video_url": "https://youtu.be/gaDdrDdczO4",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260805_MattPocock_SkillsV12WaitWhatWritingForAgentsGrillMe_口播稿.opus",
@@ -681,6 +696,7 @@
       "duration_seconds": 2005,
       "duration_display": "33:25",
       "video_url": "https://youtu.be/IKblHoNXd9o?si=jXzpo_6ObdvY6fmm",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260801_自說自話的總裁_柯伊伯帶與2700萬年大清洗_口播稿.opus",
@@ -713,6 +729,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/u76xdhpF474",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260801_McKinsey_TheBiggestAIOpportunityIsntReplacingPeople_口播稿.opus",
@@ -745,6 +762,7 @@
       "duration_seconds": 5417,
       "duration_display": "1:30:17",
       "video_url": "https://youtu.be/Bu0xNDLNORU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260730_RayDalio_AIBubbleBigCycle_口播稿.opus",
@@ -777,6 +795,7 @@
       "duration_seconds": 3427,
       "duration_display": "57:07",
       "video_url": "https://youtu.be/CxXgV54KzpQ",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260730_JeffDean_The1PercentRuleForBuildingInAI_口播稿.opus",
@@ -809,6 +828,7 @@
       "duration_seconds": 2886,
       "duration_display": "48:06",
       "video_url": "https://youtu.be/_V_ed5fuexA?si=hfeEbwwp1t4jkt0D",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260730_Harari_50年AI_口播稿.opus",
@@ -841,6 +861,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/HwmwyBgzj8c?si=TDSLG_nMyow2VXTR",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260720_AlexHormozi_StopChasingAIBuildThisInstead_口播稿.opus",
@@ -873,6 +894,7 @@
       "duration_seconds": 1875,
       "duration_display": "31:15",
       "video_url": "https://youtu.be/mpFFy_W6IWY",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260718_自說自話的總裁_人類並不孤單.opus",
@@ -905,6 +927,7 @@
       "duration_seconds": 7250,
       "duration_display": "2:00:50",
       "video_url": "https://youtu.be/_g4l7YkDQwA",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260713_DanielKokotajlo_AI2027_70PctExtinction_口播稿.opus",
@@ -937,6 +960,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/watch?v=SnKM6IFzxwM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260701_AI_DecodedGenius_AI99PercentExtinctionRisk_口播稿.opus",
@@ -969,6 +993,7 @@
       "duration_seconds": 1854,
       "duration_display": "30:54",
       "video_url": "https://youtu.be/quAx1iOKWgM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260627_自說自話的總裁_煤與Starship與2100年的地球.opus",
@@ -1001,6 +1026,7 @@
       "duration_seconds": 3852,
       "duration_display": "1:04:12",
       "video_url": "https://youtu.be/DE4_R7C1uP8",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260626_AudioBookRise_25YearsOfMentalStrength_口播稿.opus",
@@ -1033,6 +1059,7 @@
       "duration_seconds": 4532,
       "duration_display": "1:15:32",
       "video_url": "https://youtu.be/Jk7RAkFN4vk",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260619_DrDarrenCandow_CreatineForAntiAging.opus",
@@ -1065,6 +1092,7 @@
       "duration_seconds": 1730,
       "duration_display": "28:50",
       "video_url": "https://youtu.be/Tn28HA_TaQg",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260613_自說自話的總裁_上古中國的魔法時代.opus",
@@ -1097,6 +1125,7 @@
       "duration_seconds": 7000,
       "duration_display": "1:56:40",
       "video_url": "https://youtu.be/Xs94KBeIiAo",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260611_Graham_Hancock_失落古文明與12,800年前的人類浩劫.opus",
@@ -1129,6 +1158,7 @@
       "duration_seconds": 9146,
       "duration_display": "2:32:26",
       "video_url": "https://youtu.be/uLBsHXNEwAU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260608_NickHanauer_DanielPriestley_中產階級之死與AI衝擊.opus",
@@ -1161,6 +1191,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/RwlgFC6S-OE",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260602_Mo_Gawdat_AI倫理與人類未來.opus",
@@ -1193,6 +1224,7 @@
       "duration_seconds": 12979,
       "duration_display": "3:36:19",
       "video_url": "https://youtu.be/E7JwFEIK6fE",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -1225,6 +1257,7 @@
       "duration_seconds": 3214,
       "duration_display": "53:34",
       "video_url": "https://youtu.be/Hnxhw5aiBdY",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260512_歐麗娟_王維與唐代貴族.opus",
@@ -1257,6 +1290,7 @@
       "duration_seconds": 6495,
       "duration_display": "1:48:15",
       "video_url": "https://youtu.be/kwEtOyaFhCA",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -1289,6 +1323,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/m-nnyNZ0TQ0",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260423_Eagleman_DreamsWarningSignals.opus",
@@ -1321,6 +1356,7 @@
       "duration_seconds": 1155,
       "duration_display": "19:15",
       "video_url": "https://youtu.be/jb6BhIVW2Pc",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260221_被討厭的勇氣_阿德勒心理學_口播稿.opus",
@@ -1353,6 +1389,7 @@
       "duration_seconds": 5174,
       "duration_display": "1:26:14",
       "video_url": "https://youtu.be/EScIzEExWWE",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251206_AudioBookRise_ThinkSpeakInfluenceLikeAPro_口播稿.opus",
@@ -1385,6 +1422,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/live/J3n3Jbcf818",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260809_TVBS文茜_世界周報.opus",
@@ -1417,6 +1455,7 @@
       "duration_seconds": 2820,
       "duration_display": "47:00",
       "video_url": "https://youtu.be/hBtVGwuJzpk",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260630_YuvalNoahHarari_AIHackedHumanCivilization_口播稿.opus",
@@ -1449,6 +1488,7 @@
       "duration_seconds": 2891,
       "duration_display": "48:11",
       "video_url": "https://youtu.be/kC0QAejBsJo",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260627_TVBS_文茜_英國脫歐.opus",
@@ -1481,6 +1521,7 @@
       "duration_seconds": 2897,
       "duration_display": "48:17",
       "video_url": "https://youtu.be/XZ0caf8AczQ",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260627_TVBS_文茜_美伊停火.opus",
@@ -1513,6 +1554,7 @@
       "duration_seconds": 6936,
       "duration_display": "1:55:36",
       "video_url": "https://youtu.be/9NCxS__rtAo",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260526_YuvalNoahHarari_DonaldTrumpsCoreDelusion_口播稿.opus",
@@ -1545,6 +1587,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/l8KFoS59S30",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -1577,6 +1620,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/PeVMWsW1MD8",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -1609,6 +1653,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/EX3W99SdONQ",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -1641,6 +1686,7 @@
       "duration_seconds": 5639,
       "duration_display": "1:33:59",
       "video_url": "https://youtu.be/4Unch--PmW0",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.opus",
@@ -1673,6 +1719,7 @@
       "duration_seconds": 1106,
       "duration_display": "18:26",
       "video_url": "https://youtu.be/UmJ7qUpodpA",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260724_ScottGalloway_TheWeek_ChinaAIUndercut_口播稿.opus",
@@ -1705,6 +1752,7 @@
       "duration_seconds": 6228,
       "duration_display": "1:43:48",
       "video_url": "https://youtu.be/MMXGeAn21cE",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260614_陳文茜_SpaceX完美IPO與AI三巨頭同步競速.opus",
@@ -1737,6 +1785,7 @@
       "duration_seconds": 2917,
       "duration_display": "48:37",
       "video_url": "https://youtu.be/SRd3085xTM4",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260614_陳文茜_AI畢業生與文明重組.opus",
@@ -1769,6 +1818,7 @@
       "duration_seconds": 2898,
       "duration_display": "48:18",
       "video_url": "https://youtu.be/RMDIEwKDbxE",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -1801,6 +1851,7 @@
       "duration_seconds": 2893,
       "duration_display": "48:13",
       "video_url": "https://youtu.be/BV2CxpfgIto",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -1833,6 +1884,7 @@
       "duration_seconds": 575,
       "duration_display": "9:35",
       "video_url": "https://youtu.be/NXABNSy144E",
+      "eo_original_url": "https://youtu.be/wv779vmyPVY",
       "lec_num": null,
       "audio": {
         "opus": "audio/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.opus",
@@ -1865,6 +1917,7 @@
       "duration_seconds": 1415,
       "duration_display": "23:35",
       "video_url": "https://podcasts.apple.com/tw/podcast/id6798104392",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261016_Scott_膽固醇中犯罪現場_口播稿.opus",
@@ -1897,6 +1950,7 @@
       "duration_seconds": 1577,
       "duration_display": "26:17",
       "video_url": "https://podcasts.apple.com/tw/podcast/id6798104392",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261010_Scott_膽固醇上平反篇_口播稿.opus",
@@ -1929,6 +1983,7 @@
       "duration_seconds": 1672,
       "duration_display": "27:52",
       "video_url": "https://x.com/AndyL5cc/status/2106521802440868183",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20261005_BorisCherny_ClaudeCodePracticalTips_口播稿.opus",
@@ -1961,6 +2016,7 @@
       "duration_seconds": 3693,
       "duration_display": "1:01:33",
       "video_url": "https://youtu.be/hy8UstR2NEg",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260922_DeepLearningAI_SpecDrivenDevelopment_口播稿.opus",
@@ -1993,6 +2049,7 @@
       "duration_seconds": 3622,
       "duration_display": "1:00:22",
       "video_url": "https://x.com/AnatoliKopadze/status/2097380989538591155",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260910_AnatoliKopadze_GoogleADK_GraphEngineering_Ep02_口播稿.opus",
@@ -2025,6 +2082,7 @@
       "duration_seconds": 3399,
       "duration_display": "56:39",
       "video_url": "https://www.youtube.com/watch?v=zcLPGC-tvgk",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260819_UncleBob_SoftwareFundamentalsInTheAgeOfAI.opus",
@@ -2057,6 +2115,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://x.com/AnatoliKopadze/status/2080668775796314331",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260817_AnatoliKopadze_GraphEngineering.opus",
@@ -2089,6 +2148,7 @@
       "duration_seconds": 254,
       "duration_display": "4:14",
       "video_url": "https://blog.cloudflare.com/kitesurf/",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260806_Cloudflare_IntroducingKitesurf_口播稿.opus",
@@ -2121,6 +2181,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/watch?v=AyO6wyu4DEg",
+      "eo_original_url": null,
       "lec_num": 9,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part9FutureResearchAreas_口播稿.opus",
@@ -2153,6 +2214,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/watch?v=8JAqLnTaZu4",
+      "eo_original_url": null,
       "lec_num": 8,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part8AgenticEvaluationsAndLongHorizonTasks_口播稿.opus",
@@ -2185,6 +2247,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/watch?v=Uni9dqyuuDM",
+      "eo_original_url": null,
       "lec_num": 7,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part7SelfImprovementAndDeepResearchAgents_口播稿.opus",
@@ -2217,6 +2280,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/watch?v=yVnmHSAy3ck",
+      "eo_original_url": null,
       "lec_num": 6,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part6TrainTimeScalingScalingRL_口播稿.opus",
@@ -2249,6 +2313,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/watch?v=Ml_fp9XkB8Y",
+      "eo_original_url": null,
       "lec_num": 5,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part5PlanningMultiStepReasoning_口播稿.opus",
@@ -2281,6 +2346,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/watch?v=Lxh9RF5S-K0",
+      "eo_original_url": null,
       "lec_num": 4,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part4LearningFromFeedbackWithToolsCode_口播稿.opus",
@@ -2313,6 +2379,7 @@
       "duration_seconds": 4379,
       "duration_display": "1:12:59",
       "video_url": "https://www.youtube.com/watch?v=p7TdPUcPoik",
+      "eo_original_url": null,
       "lec_num": 3,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part3RobustVerification_口播稿.opus",
@@ -2345,6 +2412,7 @@
       "duration_seconds": 3801,
       "duration_display": "1:03:21",
       "video_url": "https://www.youtube.com/watch?v=-Ggc37xLj_Y",
+      "eo_original_url": null,
       "lec_num": 2,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part2TestTimeComputeScaling_口播稿.opus",
@@ -2377,6 +2445,7 @@
       "duration_seconds": 4182,
       "duration_display": "1:09:42",
       "video_url": "https://www.youtube.com/watch?v=6YnLB0XbTnI",
+      "eo_original_url": null,
       "lec_num": 1,
       "audio": {
         "opus": "audio/20260803_StanfordCS329A_Part1CourseOverview_口播稿.opus",
@@ -2409,6 +2478,7 @@
       "duration_seconds": 1211,
       "duration_display": "20:11",
       "video_url": "https://youtu.be/8RedSkw1UjE",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260802_BestPartnersTV_GraphAndLoopEngineering_口播稿.opus",
@@ -2441,6 +2511,7 @@
       "duration_seconds": 209,
       "duration_display": "3:29",
       "video_url": "https://devblogs.microsoft.com/dotnet/polyglot-unit-testing-agent/",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260731_Microsoft_NETteam_PolyglotUnitTestingAgent_口播稿.opus",
@@ -2473,6 +2544,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/qyPCVqFUyDo?si=RATOoZCFwS9e6KeI",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260727_BorisCherny_BuildingClaudeCode_口播稿.opus",
@@ -2505,6 +2577,7 @@
       "duration_seconds": 659,
       "duration_display": "10:59",
       "video_url": "https://youtu.be/n0VhIVtviC0",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260723_MattPocock_PrototypeSkill_口播稿.opus",
@@ -2537,6 +2610,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://www.youtube.com/live/251hsWgoTPM?si=svpv9fFpnsrbn5gv",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260713_MattPocock_WayfinderDemo.opus",
@@ -2569,6 +2643,7 @@
       "duration_seconds": 482,
       "duration_display": "8:02",
       "video_url": "https://youtu.be/goU9VIXA8II",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260707_CedricClyburn_MCP_vs_Skills.opus",
@@ -2601,6 +2676,7 @@
       "duration_seconds": 1799,
       "duration_display": "29:59",
       "video_url": "https://youtu.be/cGWJd-cHdCc",
+      "eo_original_url": null,
       "lec_num": 35,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI3.5_DeepLearningOptimization訓練深度學習模型需要很多小撇步.opus",
@@ -2633,6 +2709,7 @@
       "duration_seconds": 257,
       "duration_display": "4:17",
       "video_url": "https://youtu.be/ERK7wOgHThg",
+      "eo_original_url": null,
       "lec_num": 34,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI3.4_LossFunctionDesign甚麼才叫好模型呢.opus",
@@ -2665,6 +2742,7 @@
       "duration_seconds": 1199,
       "duration_display": "19:59",
       "video_url": "https://youtu.be/speDkBn6jqo",
+      "eo_original_url": null,
       "lec_num": 33,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI3.3_NeuralNetworkHypothesis如何建構深度學習的類神經網路.opus",
@@ -2697,6 +2775,7 @@
       "duration_seconds": 1395,
       "duration_display": "23:15",
       "video_url": "https://youtu.be/orO0W7kEClA",
+      "eo_original_url": null,
       "lec_num": 32,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI3.2_DeepLearning類神經網路改名為深度學習才能一飛衝天.opus",
@@ -2729,6 +2808,7 @@
       "duration_seconds": 1995,
       "duration_display": "33:15",
       "video_url": "https://youtu.be/AAK7tyk7Q2k",
+      "eo_original_url": null,
       "lec_num": 31,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI3.1_Validation機器學習必問問題如何挑選模型.opus",
@@ -2761,6 +2841,7 @@
       "duration_seconds": 1127,
       "duration_display": "18:47",
       "video_url": "https://youtu.be/jWLAMrdrvtg",
+      "eo_original_url": null,
       "lec_num": 24,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI2.4_EnsembleBaggingRandomForest樹木擴展成森林來提升穩定度_口播稿.opus",
@@ -2793,6 +2874,7 @@
       "duration_seconds": 2168,
       "duration_display": "36:08",
       "video_url": "https://youtu.be/C-Pzmd-mfvk",
+      "eo_original_url": null,
       "lec_num": 23,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI2.3_DecisionTree自動學習模擬人類決策過程的模型_口播稿.opus",
@@ -2825,6 +2907,7 @@
       "duration_seconds": 952,
       "duration_display": "15:52",
       "video_url": "https://youtu.be/us6-znCoeZA",
+      "eo_original_url": null,
       "lec_num": 22,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI2.2_Overfitting機器學習最令人聞之色變的情況為何會發生_口播稿.opus",
@@ -2857,6 +2940,7 @@
       "duration_seconds": 2411,
       "duration_display": "40:11",
       "video_url": "https://youtu.be/YLRkX2nxOf4",
+      "eo_original_url": null,
       "lec_num": 21,
       "audio": {
         "opus": "audio/20260705_NTUFAI_FAI2.1_NonlinearTransform為什麼需要非線性的模型呢_口播稿.opus",
@@ -2889,6 +2973,7 @@
       "duration_seconds": 745,
       "duration_display": "12:25",
       "video_url": "https://youtu.be/185XGEMefgc?si=-jXndcSG4FubTQtN",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260701_GoogleCloudTech_MCP_vs_API.opus",
@@ -2921,6 +3006,7 @@
       "duration_seconds": 3139,
       "duration_display": "52:19",
       "video_url": "https://youtu.be/wDf1IR8yP9s",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260627_CNBC_ZAI_Chinese_OpenSourceMoment.opus",
@@ -2953,6 +3039,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://developer.apple.com/videos/play/wwdc2026/232/",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260627_Angelos_WWDC26_LocalAgenticAI_MLX.opus",
@@ -2985,6 +3072,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://martinfowler.com/articles/harness-engineering.html",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260626_MartinFowler_HarnessEngineering.opus",
@@ -3017,6 +3105,7 @@
       "duration_seconds": 207,
       "duration_display": "3:27",
       "video_url": "https://bun.com/blog/bun-in-rust",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260625_JarredSumner_BunInRust_口播稿.opus",
@@ -3049,6 +3138,7 @@
       "duration_seconds": 3628,
       "duration_display": "1:00:28",
       "video_url": "https://www.youtube.com/live/uCFW0i9xrBc",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260620_Kaggle_5DayGenAI_Day5.opus",
@@ -3081,6 +3171,7 @@
       "duration_seconds": 3766,
       "duration_display": "1:02:46",
       "video_url": "https://www.youtube.com/live/odvuLMJWUSU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260620_Kaggle_5DayGenAI_Day4.opus",
@@ -3113,6 +3204,7 @@
       "duration_seconds": 3449,
       "duration_display": "57:29",
       "video_url": "https://www.youtube.com/live/1T2mxYZkqL0",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260620_Kaggle_5DayAIAgents_Day3.opus",
@@ -3145,6 +3237,7 @@
       "duration_seconds": 3155,
       "duration_display": "52:35",
       "video_url": "https://www.youtube.com/live/PGI_S59EoRA",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260620_Kaggle_5DayAIAgents_Day2.opus",
@@ -3177,6 +3270,7 @@
       "duration_seconds": 3091,
       "duration_display": "51:31",
       "video_url": "https://www.youtube.com/live/7iic3Zj427M",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260620_Kaggle_5DayAIAgents_Day1.opus",
@@ -3209,6 +3303,7 @@
       "duration_seconds": 1795,
       "duration_display": "29:55",
       "video_url": "https://youtu.be/AZ5jJSQ0pBI",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260619_馬臉姐_AI教父辛頓的恐懼與Sable末日小說.opus",
@@ -3241,6 +3336,7 @@
       "duration_seconds": 3744,
       "duration_display": "1:02:24",
       "video_url": "https://youtu.be/nQwJVHCtDDY",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260619_MattPocock_AgenticEngineeringWorkflow.opus",
@@ -3273,6 +3369,7 @@
       "duration_seconds": 1899,
       "duration_display": "31:39",
       "video_url": "https://youtu.be/OaRhpwz_TGM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260619_AndrewNg_FutureOfAIAgents.opus",
@@ -3305,6 +3402,7 @@
       "duration_seconds": 3554,
       "duration_display": "59:14",
       "video_url": "https://www.youtube.com/live/vmybpMc4GMY",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260619_AWSShowAndTell_AIPoweredSDLC.opus",
@@ -3337,6 +3435,7 @@
       "duration_seconds": 1294,
       "duration_display": "21:34",
       "video_url": "https://youtu.be/ghJmWQCIHRM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260618_TaraAgyemang_WebMCP.opus",
@@ -3369,6 +3468,7 @@
       "duration_seconds": 1090,
       "duration_display": "18:10",
       "video_url": "https://youtu.be/MY9F9K7wWX4",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260618_MarieHaynes_OKF.opus",
@@ -3401,6 +3501,7 @@
       "duration_seconds": 2780,
       "duration_display": "46:20",
       "video_url": "https://youtu.be/am_oeAoUhew",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260617_RyanLopopolo_HarnessEngineering.opus",
@@ -3433,6 +3534,7 @@
       "duration_seconds": 3534,
       "duration_display": "58:54",
       "video_url": "https://youtu.be/72Xj8k5WQX4",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -3465,6 +3567,7 @@
       "duration_seconds": 509,
       "duration_display": "8:29",
       "video_url": "https://youtu.be/Zqno_vux6d8",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260613_Smitha_AI_agents_explained.opus",
@@ -3497,6 +3600,7 @@
       "duration_seconds": 4039,
       "duration_display": "1:07:19",
       "video_url": "https://youtu.be/wE1ZgJdt4uM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -3529,6 +3633,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/zjFE-dBzP_E",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260612_Matthew_Berman_四個必試開源AI專案.opus",
@@ -3561,6 +3666,7 @@
       "duration_seconds": 1394,
       "duration_display": "23:14",
       "video_url": "https://youtu.be/4QQ7yn37Ipk",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260610_PoojaTrivedi_WSL_Containers_改進及_CLI_與_APIs.opus",
@@ -3593,6 +3699,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/_gCXmKjDecU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -3625,6 +3732,7 @@
       "duration_seconds": 960,
       "duration_display": "16:00",
       "video_url": "https://youtu.be/hCMrEfPG2Yg>",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -3657,6 +3765,7 @@
       "duration_seconds": 784,
       "duration_display": "13:04",
       "video_url": "https://youtu.be/s5T5oQJcJ6U",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260608_MattPocock_teach_skill_個人化學習.opus",
@@ -3689,6 +3798,7 @@
       "duration_seconds": 1798,
       "duration_display": "29:58",
       "video_url": "https://youtu.be/D_v8lW-JcHo",
+      "eo_original_url": null,
       "lec_num": 700,
       "audio": {
         "opus": "audio/20260606_NTUFAI_Sharing_口播稿.opus",
@@ -3721,6 +3831,7 @@
       "duration_seconds": 4300,
       "duration_display": "1:11:40",
       "video_url": "https://youtu.be/9EEm4iMAF5s",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260605_StanfordCS336_Guest_DanFu_口播稿.opus",
@@ -3753,6 +3864,7 @@
       "duration_seconds": 4659,
       "duration_display": "1:17:39",
       "video_url": "https://youtu.be/26FtD08ZpOU",
+      "eo_original_url": null,
       "lec_num": 17,
       "audio": {
         "opus": "audio/20260604_StanfordCS336_Lecture17_AlignmentMultimodality_口播稿.opus",
@@ -3785,6 +3897,7 @@
       "duration_seconds": 2306,
       "duration_display": "38:26",
       "video_url": "https://youtu.be/L81ueoIUXTg",
+      "eo_original_url": null,
       "lec_num": 63,
       "audio": {
         "opus": "audio/20260604_NTUFAI_FAI6.3_Agents可以動手的代理人真的要來了_口播稿.opus",
@@ -3817,6 +3930,7 @@
       "duration_seconds": 780,
       "duration_display": "13:00",
       "video_url": "https://youtu.be/c0hHSsb7b5Y",
+      "eo_original_url": null,
       "lec_num": 62,
       "audio": {
         "opus": "audio/20260603_NTUFAI_FAI6.2_MultimodalLLMs如何讓語言模型也可以理解與生成影像聲音等資訊呢_口播稿.opus",
@@ -3849,6 +3963,7 @@
       "duration_seconds": 1502,
       "duration_display": "25:02",
       "video_url": "https://youtu.be/rjIFxHB_H3o",
+      "eo_original_url": null,
       "lec_num": 61,
       "audio": {
         "opus": "audio/20260603_NTUFAI_FAI6.1_GenerativeAILargeLanguageModels生成式人工智慧之大型語言模型_口播稿.opus",
@@ -3881,6 +3996,7 @@
       "duration_seconds": 1231,
       "duration_display": "20:31",
       "video_url": "https://youtu.be/rmvDxxNubIg",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -3913,6 +4029,7 @@
       "duration_seconds": 1710,
       "duration_display": "28:30",
       "video_url": "https://youtu.be/Ak7fyNU4M5o",
+      "eo_original_url": null,
       "lec_num": 54,
       "audio": {
         "opus": "audio/20260530_NTUFAI_FAI5.4_DensityEstimationwithRBFNetworks了解資料的整體分布_口播稿.opus",
@@ -3945,6 +4062,7 @@
       "duration_seconds": 876,
       "duration_display": "14:36",
       "video_url": "https://youtu.be/hVaV3cSA5Nk",
+      "eo_original_url": null,
       "lec_num": 53,
       "audio": {
         "opus": "audio/20260528_NTUFAI_FAI5.3_RepresentationLearningwithAutoencoder學習好的資料表徵_口播稿.opus",
@@ -3977,6 +4095,7 @@
       "duration_seconds": 1324,
       "duration_display": "22:04",
       "video_url": "https://youtu.be/eSP7PLTXNy8",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4009,6 +4128,7 @@
       "duration_seconds": 171,
       "duration_display": "2:51",
       "video_url": "https://youtu.be/6bs5b4FltCU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4041,6 +4161,7 @@
       "duration_seconds": 2379,
       "duration_display": "39:39",
       "video_url": "https://youtu.be/2n41YjR5QfU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4073,6 +4194,7 @@
       "duration_seconds": 4550,
       "duration_display": "1:15:50",
       "video_url": "https://youtu.be/dIFAi87Ws4E",
+      "eo_original_url": null,
       "lec_num": 16,
       "audio": {
         "opus": "audio/20260527_StanfordCS336_Lecture16_RLVR_口播稿.opus",
@@ -4105,6 +4227,7 @@
       "duration_seconds": 4794,
       "duration_display": "1:19:54",
       "video_url": "https://youtu.be/2oH6PWPrYFo",
+      "eo_original_url": null,
       "lec_num": 15,
       "audio": {
         "opus": "audio/20260527_StanfordCS336_Lecture15_MidPostTraining_口播稿.opus",
@@ -4137,6 +4260,7 @@
       "duration_seconds": 5086,
       "duration_display": "1:24:46",
       "video_url": "https://youtu.be/5sxHosTLPF8",
+      "eo_original_url": null,
       "lec_num": 14,
       "audio": {
         "opus": "audio/20260527_StanfordCS336_Lecture14_Data_口播稿.opus",
@@ -4169,6 +4293,7 @@
       "duration_seconds": 977,
       "duration_display": "16:17",
       "video_url": "https://youtu.be/YZg4GKLduV4",
+      "eo_original_url": null,
       "lec_num": 52,
       "audio": {
         "opus": "audio/20260527_NTUFAI_FAI5.2_KMeansClustering怎麼能不知道的K平均演算法_口播稿.opus",
@@ -4201,6 +4326,7 @@
       "duration_seconds": 2384,
       "duration_display": "39:44",
       "video_url": "https://youtu.be/djqhfM4Nr8g",
+      "eo_original_url": null,
       "lec_num": 51,
       "audio": {
         "opus": "audio/20260527_NTUFAI_FAI5.1_UnsupervisedMachineLearning非監督式機器學習_口播稿.opus",
@@ -4233,6 +4359,7 @@
       "duration_seconds": 540,
       "duration_display": "9:00",
       "video_url": "https://youtu.be/mViFYTwWvcM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4265,6 +4392,7 @@
       "duration_seconds": 135,
       "duration_display": "2:15",
       "video_url": "https://youtu.be/2l4Ns2kZrZo",
+      "eo_original_url": null,
       "lec_num": 48,
       "audio": {
         "opus": "audio/20260525_NTUFAI_FAI4.8_WhenToDeep甚麼時候適合用深度學習呢_口播稿.opus",
@@ -4297,6 +4425,7 @@
       "duration_seconds": 890,
       "duration_display": "14:50",
       "video_url": "https://youtu.be/MlmTsFkBMBo",
+      "eo_original_url": null,
       "lec_num": 47,
       "audio": {
         "opus": "audio/20260525_NTUFAI_FAI4.7_RegularizationTechniquesforDeepLearning訓練模型時不能不知道的小撇步_口播稿.opus",
@@ -4329,6 +4458,7 @@
       "duration_seconds": 377,
       "duration_display": "6:17",
       "video_url": "https://youtu.be/UUNwqY7i-hA",
+      "eo_original_url": null,
       "lec_num": 46,
       "audio": {
         "opus": "audio/20260525_NTUFAI_FAI4.6_RecurrentNeuralNetwork處理序列資料你不能不知道的RNN_口播稿.opus",
@@ -4361,6 +4491,7 @@
       "duration_seconds": 1583,
       "duration_display": "26:23",
       "video_url": "https://youtu.be/wKAeqSfIX5g",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4393,6 +4524,7 @@
       "duration_seconds": 1161,
       "duration_display": "19:21",
       "video_url": "https://youtu.be/g8um2AEf5ZA",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4425,6 +4557,7 @@
       "duration_seconds": 1270,
       "duration_display": "21:10",
       "video_url": "https://youtu.be/iskDC5zih9s",
+      "eo_original_url": null,
       "lec_num": 45,
       "audio": {
         "opus": "audio/20260524_NTUFAI_FAI4.5_ConvolutionalNeuralNetwork處理影像你不能不知道的CNN_口播稿.opus",
@@ -4457,6 +4590,7 @@
       "duration_seconds": 716,
       "duration_display": "11:56",
       "video_url": "https://youtu.be/LILjirWi-yg",
+      "eo_original_url": null,
       "lec_num": 44,
       "audio": {
         "opus": "audio/20260524_NTUFAI_FAI4.4_VanishingGradient訓練模型跟人生一樣不順怎麼辦_口播稿.opus",
@@ -4489,6 +4623,7 @@
       "duration_seconds": 2357,
       "duration_display": "39:17",
       "video_url": "https://youtu.be/nBi9EfCNrNs",
+      "eo_original_url": null,
       "lec_num": 43,
       "audio": {
         "opus": "audio/20260524_NTUFAI_FAI4.3_RepresentationLearningPreTraining好的開始是成功的一半_口播稿.opus",
@@ -4521,6 +4656,7 @@
       "duration_seconds": 1600,
       "duration_display": "26:40",
       "video_url": "https://youtu.be/jAE6ScoUX6I",
+      "eo_original_url": null,
       "lec_num": 42,
       "audio": {
         "opus": "audio/20260524_NTUFAI_FAI4.2_Backpropagation參數這麼多到底怎麼有效率算出來的呢_口播稿.opus",
@@ -4553,6 +4689,7 @@
       "duration_seconds": 1080,
       "duration_display": "18:00",
       "video_url": "https://youtu.be/bf6P46Po8yo",
+      "eo_original_url": null,
       "lec_num": 41,
       "audio": {
         "opus": "audio/20260524_NTUFAI_FAI4.1_DeepLearningChallengesRecap使用深度學習會遇到的各個難題_口播稿.opus",
@@ -4585,6 +4722,7 @@
       "duration_seconds": 2371,
       "duration_display": "39:31",
       "video_url": "https://youtu.be/CwePo4847ho",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4617,6 +4755,7 @@
       "duration_seconds": 641,
       "duration_display": "10:41",
       "video_url": "https://youtu.be/BacJ6sEhqMo",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4649,6 +4788,7 @@
       "duration_seconds": 1227,
       "duration_display": "20:27",
       "video_url": "https://youtu.be/C_GG5g38vLU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4681,6 +4821,7 @@
       "duration_seconds": 4921,
       "duration_display": "1:22:01",
       "video_url": "https://youtu.be/-qm0ln33G24",
+      "eo_original_url": null,
       "lec_num": 13,
       "audio": {
         "opus": "audio/20260519_StanfordCS336_Lecture13_DataSourcesDatasets_口播稿.opus",
@@ -4713,6 +4854,7 @@
       "duration_seconds": 4714,
       "duration_display": "1:18:34",
       "video_url": "https://youtu.be/JpAxdTWQJxM",
+      "eo_original_url": null,
       "lec_num": 12,
       "audio": {
         "opus": "audio/20260519_StanfordCS336_Lecture12_Evaluation_口播稿.opus",
@@ -4745,6 +4887,7 @@
       "duration_seconds": 4623,
       "duration_display": "1:17:03",
       "video_url": "https://youtu.be/vTfEyOyzV9E",
+      "eo_original_url": null,
       "lec_num": 11,
       "audio": {
         "opus": "audio/20260519_StanfordCS336_Lecture11_ScalingLaws_口播稿.opus",
@@ -4777,6 +4920,7 @@
       "duration_seconds": 869,
       "duration_display": "14:29",
       "video_url": "https://youtu.be/bzWI3Dil9Ig",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4809,6 +4953,7 @@
       "duration_seconds": 905,
       "duration_display": "15:05",
       "video_url": "https://youtu.be/4VhbYlfC7Gs",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4841,6 +4986,7 @@
       "duration_seconds": 1366,
       "duration_display": "22:46",
       "video_url": "https://youtu.be/Osl4NgAXvRk",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4873,6 +5019,7 @@
       "duration_seconds": 1106,
       "duration_display": "18:26",
       "video_url": "https://youtu.be/v4F1gFy-hqg",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4905,6 +5052,7 @@
       "duration_seconds": 5879,
       "duration_display": "1:37:59",
       "video_url": "https://youtu.be/julbw1JuAz0",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -4937,6 +5085,7 @@
       "duration_seconds": 5130,
       "duration_display": "1:25:30",
       "video_url": "https://youtu.be/EfM546A79aM",
+      "eo_original_url": null,
       "lec_num": 10,
       "audio": {
         "opus": "audio/20260511_StanfordCS336_Lecture10_Inference_口播稿.opus",
@@ -4969,6 +5118,7 @@
       "duration_seconds": 3825,
       "duration_display": "1:03:45",
       "video_url": "https://youtu.be/s06mSAGN4gM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -5001,6 +5151,7 @@
       "duration_seconds": 1167,
       "duration_display": "19:27",
       "video_url": "https://youtu.be/1P10bPzJRUc",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -5033,6 +5184,7 @@
       "duration_seconds": 4677,
       "duration_display": "1:17:57",
       "video_url": "https://youtu.be/Q15rhEWZPQ4",
+      "eo_original_url": null,
       "lec_num": 9,
       "audio": {
         "opus": "audio/20260430_StanfordCS336_Lecture9_ScalingLaws_口播稿.opus",
@@ -5065,6 +5217,7 @@
       "duration_seconds": 1394,
       "duration_display": "23:14",
       "video_url": "https://youtu.be/jtU7Bj6ztDA",
+      "eo_original_url": null,
       "lec_num": 16,
       "audio": {
         "opus": "audio/20260429_NTUFAI_FAI1.6_超實用的邏輯迴歸你真的懂嗎_口播稿.opus",
@@ -5097,6 +5250,7 @@
       "duration_seconds": 1104,
       "duration_display": "18:24",
       "video_url": "https://youtu.be/qmIz-LiluRM",
+      "eo_original_url": null,
       "lec_num": 15,
       "audio": {
         "opus": "audio/20260429_NTUFAI_FAI1.5_國中就學過的線性迴歸你還記得嗎_口播稿.opus",
@@ -5129,6 +5283,7 @@
       "duration_seconds": 814,
       "duration_display": "13:34",
       "video_url": "https://youtu.be/K99dTKVGIj8",
+      "eo_original_url": null,
       "lec_num": 14,
       "audio": {
         "opus": "audio/20260429_NTUFAI_FAI1.4_機器要開始學習囉_口播稿.opus",
@@ -5161,6 +5316,7 @@
       "duration_seconds": 1492,
       "duration_display": "24:52",
       "video_url": "https://youtu.be/LHJNy4KbYcs",
+      "eo_original_url": null,
       "lec_num": 13,
       "audio": {
         "opus": "audio/20260429_NTUFAI_FAI1.3_請按照步驟來用機器學習_口播稿.opus",
@@ -5193,6 +5349,7 @@
       "duration_seconds": 1579,
       "duration_display": "26:19",
       "video_url": "https://youtu.be/H8gX4TIYKmg",
+      "eo_original_url": null,
       "lec_num": 12,
       "audio": {
         "opus": "audio/20260429_NTUFAI_FAI1.2_你不能到現在還不懂甚麼是機器學習_口播稿.opus",
@@ -5225,6 +5382,7 @@
       "duration_seconds": 589,
       "duration_display": "9:49",
       "video_url": "https://youtu.be/ArSDpRmzVls",
+      "eo_original_url": null,
       "lec_num": 11,
       "audio": {
         "opus": "audio/20260429_NTUFAI_FAI1.1_監督式機器學習之線性模型_口播稿.opus",
@@ -5257,6 +5415,7 @@
       "duration_seconds": 4810,
       "duration_display": "1:20:10",
       "video_url": "https://youtu.be/6-cXp-aOmdg",
+      "eo_original_url": null,
       "lec_num": 8,
       "audio": {
         "opus": "audio/20260428_StanfordCS336_Lecture8_ParallelismTensorPipeline_口播稿.opus",
@@ -5289,6 +5448,7 @@
       "duration_seconds": 4862,
       "duration_display": "1:21:02",
       "video_url": "https://youtu.be/SzpOcwdIL0Y",
+      "eo_original_url": null,
       "lec_num": 7,
       "audio": {
         "opus": "audio/20260428_StanfordCS336_Lecture7_ParallelismDataParallel_口播稿.opus",
@@ -5321,6 +5481,7 @@
       "duration_seconds": 5201,
       "duration_display": "1:26:41",
       "video_url": "https://youtu.be/xnDHaNUvHBg",
+      "eo_original_url": null,
       "lec_num": 6,
       "audio": {
         "opus": "audio/20260428_StanfordCS336_Lecture6_KernelsTritonXLA_口播稿.opus",
@@ -5353,6 +5514,7 @@
       "duration_seconds": 5262,
       "duration_display": "1:27:42",
       "video_url": "https://youtu.be/m3i2mk5hs8U",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260425_李宏毅_AI自我修正Decoding到Reasoning.opus",
@@ -5385,6 +5547,7 @@
       "duration_seconds": 4719,
       "duration_display": "1:18:39",
       "video_url": "https://youtu.be/izZba4UA7iY",
+      "eo_original_url": null,
       "lec_num": 5,
       "audio": {
         "opus": "audio/20260420_StanfordCS336_Lecture5_GPUsTPUs_口播稿.opus",
@@ -5417,6 +5580,7 @@
       "duration_seconds": 6450,
       "duration_display": "1:47:30",
       "video_url": "https://www.youtube.com/live/K-mA3MZ_EzU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260417_MattPocock_LiveEverlightV2Build_口播稿.opus",
@@ -5449,6 +5613,7 @@
       "duration_seconds": 403,
       "duration_display": "6:43",
       "video_url": "https://www.youtube.com/watch?v=KZPo15M2DbM",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260416_GoogleCloudTech_AIAgentLongTermMemory_MemoryBank_口播稿.opus",
@@ -5481,6 +5646,7 @@
       "duration_seconds": 5180,
       "duration_display": "1:26:20",
       "video_url": "https://youtu.be/cKSwj_qZ8Jg",
+      "eo_original_url": null,
       "lec_num": 4,
       "audio": {
         "opus": "audio/20260415_StanfordCS336_Lecture4_AttentionAlternatives_口播稿.opus",
@@ -5513,6 +5679,7 @@
       "duration_seconds": 5354,
       "duration_display": "1:29:14",
       "video_url": "https://youtu.be/lVynu4bo1rY",
+      "eo_original_url": null,
       "lec_num": 3,
       "audio": {
         "opus": "audio/20260415_StanfordCS336_Lecture3_Architectures_口播稿.opus",
@@ -5545,6 +5712,7 @@
       "duration_seconds": 4645,
       "duration_display": "1:17:25",
       "video_url": "https://youtu.be/kuYAsz7zspQ",
+      "eo_original_url": null,
       "lec_num": 2,
       "audio": {
         "opus": "audio/20260414_StanfordCS336_Lecture2_PyTorchResourceAccounting_口播稿.opus",
@@ -5577,6 +5745,7 @@
       "duration_seconds": 4762,
       "duration_display": "1:19:22",
       "video_url": "https://youtu.be/JuoVZkPBiKk",
+      "eo_original_url": null,
       "lec_num": 1,
       "audio": {
         "opus": "audio/20260414_StanfordCS336_Lecture1_OverviewTokenization_口播稿.opus",
@@ -5609,6 +5778,7 @@
       "duration_seconds": 5541,
       "duration_display": "1:32:21",
       "video_url": "https://youtu.be/R6fZR_9kmIw",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260412_李宏毅_Harness_Engineering駕馭工程.opus",
@@ -5641,6 +5811,7 @@
       "duration_seconds": 444,
       "duration_display": "7:24",
       "video_url": "https://www.youtube.com/watch?v=HDqzJJhZsxw",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260408_GoogleCloudTech_HowToAddPersistentMemory_口播稿.opus",
@@ -5673,6 +5844,7 @@
       "duration_seconds": 363,
       "duration_display": "6:03",
       "video_url": "https://www.youtube.com/watch?v=vfVcDUCucSs",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260326_GoogleCloudTech_HowToAddShortTermMemory_口播稿.opus",
@@ -5705,6 +5877,7 @@
       "duration_seconds": 480,
       "duration_display": "8:00",
       "video_url": "https://www.youtube.com/watch?v=89KKm_a4M7A",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260317_GoogleCloudTech_3AdvancedAIAgentDesignPatterns_口播稿.opus",
@@ -5737,6 +5910,7 @@
       "duration_seconds": 1991,
       "duration_display": "33:11",
       "video_url": "https://youtu.be/ZwPdq140EKQ",
+      "eo_original_url": null,
       "lec_num": 800,
       "audio": {
         "opus": "audio/20260311_NTUFAI_FinalProject_GameAgent誰是牛頭王_口播稿.opus",
@@ -5769,6 +5943,7 @@
       "duration_seconds": 1068,
       "duration_display": "17:48",
       "video_url": "https://youtu.be/DsyvgC51t2E",
+      "eo_original_url": null,
       "lec_num": 0,
       "audio": {
         "opus": "audio/20260311_NTUFAI_FAI0_課程介紹與規定_口播稿.opus",
@@ -5801,6 +5976,7 @@
       "duration_seconds": 501,
       "duration_display": "8:21",
       "video_url": "https://www.youtube.com/watch?v=GDm_uH6VxPY",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20260227_GoogleCloudTech_AIAgentDesignPatterns_口播稿.opus",
@@ -5833,6 +6009,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/vqfMFavnvxU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": null,
@@ -5865,6 +6042,7 @@
       "duration_seconds": 653,
       "duration_display": "10:53",
       "video_url": "https://www.youtube.com/watch?v=vuBvf7ZRKTA",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251212_GoogleCloudTech_HowToEvaluateAgentsInPractice_口播稿.opus",
@@ -5897,6 +6075,7 @@
       "duration_seconds": 511,
       "duration_display": "8:31",
       "video_url": "https://www.youtube.com/watch?v=WZZLtwnZ4w0",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251203_GoogleCloudTech_TheAgentEvaluationRevolution_口播稿.opus",
@@ -5929,6 +6108,7 @@
       "duration_seconds": 541,
       "duration_display": "9:01",
       "video_url": "https://www.youtube.com/watch?v=XwlVHm3JKWU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251117_GoogleCloudTech_BuildingYourOwnMCPServer_ADK_口播稿.opus",
@@ -5961,6 +6141,7 @@
       "duration_seconds": 459,
       "duration_display": "7:39",
       "video_url": "https://www.youtube.com/watch?v=JnKkdHaatwU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251107_GoogleCloudTech_ConnectingADKAgentsToMCPServers_口播稿.opus",
@@ -5993,6 +6174,7 @@
       "duration_seconds": 2358,
       "duration_display": "39:18",
       "video_url": "https://youtu.be/GrxU2GK842w",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251031_馬臉姐_AI2027報告兩種結局與台灣的關鍵角色.opus",
@@ -6025,6 +6207,7 @@
       "duration_seconds": 292,
       "duration_display": "4:52",
       "video_url": "https://www.youtube.com/watch?v=WfJcCeLZD2I",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251008_GoogleCloudTech_WorkflowAgentsAndCommunication_ADK_口播稿.opus",
@@ -6057,6 +6240,7 @@
       "duration_seconds": 317,
       "duration_display": "5:17",
       "video_url": "https://www.youtube.com/watch?v=pX0_iIfRilU",
+      "eo_original_url": null,
       "lec_num": null,
       "audio": {
         "opus": "audio/20251001_GoogleCloudTech_FoundationsOfMultiAgentSystems_ADK_口播稿.opus",
@@ -6089,6 +6273,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/DpxNW0T8CWg",
+      "eo_original_url": null,
       "lec_num": 26,
       "audio": {
         "opus": "audio/20160712_JelaniNelson_AdvancedAlgorithmsCS224_Lecture26.opus",
@@ -6121,6 +6306,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/M42rQM0vC4g",
+      "eo_original_url": null,
       "lec_num": 25,
       "audio": {
         "opus": "audio/20160712_JelaniNelson_AdvancedAlgorithmsCS224_Lecture25.opus",
@@ -6153,6 +6339,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/GAKpnKLnJtc",
+      "eo_original_url": null,
       "lec_num": 24,
       "audio": {
         "opus": "audio/20160712_JelaniNelson_AdvancedAlgorithmsCS224_Lecture24.opus",
@@ -6185,6 +6372,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/nDLe6_sPSfs",
+      "eo_original_url": null,
       "lec_num": 23,
       "audio": {
         "opus": "audio/20160712_JelaniNelson_AdvancedAlgorithmsCS224_Lecture23.opus",
@@ -6217,6 +6405,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/KBVkri8k3Ao",
+      "eo_original_url": null,
       "lec_num": 9,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture9.opus",
@@ -6249,6 +6438,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/aHW6HKVC-SY",
+      "eo_original_url": null,
       "lec_num": 8,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture8.opus",
@@ -6281,6 +6471,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/LbX51mey3vo",
+      "eo_original_url": null,
       "lec_num": 7,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture7.opus",
@@ -6313,6 +6504,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/gxp_FrgTkQI",
+      "eo_original_url": null,
       "lec_num": 6,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture6.opus",
@@ -6345,6 +6537,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/rLMikQTOVnI",
+      "eo_original_url": null,
       "lec_num": 5,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture5.opus",
@@ -6377,6 +6570,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/edOWKZE1t84",
+      "eo_original_url": null,
       "lec_num": 4,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture4.opus",
@@ -6409,6 +6603,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/WqBc0ZCU4Uw",
+      "eo_original_url": null,
       "lec_num": 3,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture3.opus",
@@ -6441,6 +6636,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/HFqO_8Eoc1U",
+      "eo_original_url": null,
       "lec_num": 22,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture22.opus",
@@ -6473,6 +6669,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/rfTt7k6Nv-I",
+      "eo_original_url": null,
       "lec_num": 21,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture21.opus",
@@ -6505,6 +6702,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/TdTFYVjzs1I",
+      "eo_original_url": null,
       "lec_num": 20,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture20.opus",
@@ -6537,6 +6735,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/3_o0-zPRQqw",
+      "eo_original_url": null,
       "lec_num": 2,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture2.opus",
@@ -6569,6 +6768,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/R9mT5CtdHLg",
+      "eo_original_url": null,
       "lec_num": 19,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture19.opus",
@@ -6601,6 +6801,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/kqt1YV9dEoE",
+      "eo_original_url": null,
       "lec_num": 18,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture18.opus",
@@ -6633,6 +6834,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/PPCnYiTpbCo",
+      "eo_original_url": null,
       "lec_num": 17,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture17.opus",
@@ -6665,6 +6867,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/4A5LiJpPDRw",
+      "eo_original_url": null,
       "lec_num": 16,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture16.opus",
@@ -6697,6 +6900,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/U7158Q-2rJc",
+      "eo_original_url": null,
       "lec_num": 15,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture15.opus",
@@ -6729,6 +6933,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/VuM1WnwEMRQ",
+      "eo_original_url": null,
       "lec_num": 13,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture13.opus",
@@ -6761,6 +6966,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/2Gl-yNso0_0",
+      "eo_original_url": null,
       "lec_num": 12,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture12.opus",
@@ -6793,6 +6999,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/vnS9_NKoEKI",
+      "eo_original_url": null,
       "lec_num": 11,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture11.opus",
@@ -6825,6 +7032,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/Jsg9TwLRTbM",
+      "eo_original_url": null,
       "lec_num": 10,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture10.opus",
@@ -6857,6 +7065,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "https://youtu.be/0JUN9aDxVmI",
+      "eo_original_url": null,
       "lec_num": 1,
       "audio": {
         "opus": "audio/20160711_JelaniNelson_AdvancedAlgorithmsCS224_Lecture1.opus",
@@ -6889,6 +7098,7 @@
       "duration_seconds": null,
       "duration_display": null,
       "video_url": "http://people.seas.harvard.edu/~cs224/fall14/lec/lec14.pdf",
+      "eo_original_url": null,
       "lec_num": 14,
       "audio": {
         "opus": "audio/20141016_PiotrIndyk_HarvardCS224AdvancedAlgorithmsLecture14_NearestNeighbor_LSH.opus",
