@@ -59,7 +59,10 @@
 // 2026-11-30 (v3)：bump CACHE_VERSION（筆記金句逐字稿重建 + 原始來源影片欄位改名 original_video_url）
 //           — .md / .txt 走 raw.githubusercontent 落到下方 app shell cache-first，需清舊快取
 //           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
-const CACHE_VERSION = 'v2026-11-30-utley5';
+// 2026-12-10：bump CACHE_VERSION（新增 Dr. Tina Seelig 好運筆記 + 逐字稿 + 三格式音檔）
+//           — 新增 .md / .txt 與音檔 → SW cache-first 需清舊快取
+//           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
+const CACHE_VERSION = 'v2026-12-10-seelig';
 const APP_SHELL_CACHE = `app-shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `runtime-${CACHE_VERSION}`;
 

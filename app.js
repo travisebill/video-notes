@@ -39,7 +39,10 @@ const RAW_BASE = 'https://raw.githubusercontent.com/travisebill/video-notes/main
 // 2026-11-30 (v2.19)：bump v2.18 → v2.19（聚焦360 口播稿改寫重錄 + 逐字稿重建）
 //           — 音檔 binary 內容改變但 URL 不變 → query string 是唯一的 cache-busting 機制
 //           — 必須同步 bump sw.js CACHE_VERSION
-const AUDIO_CACHE_BUST = 'v2.20-utley';
+// 2026-12-10 (v2.21)：bump v2.20 → v2.21（新增 Dr. Tina Seelig 口播稿 + 三格式音檔 + 筆記）
+//           — 新增音檔 URL pattern 不變但需要避免瀏覽器拿到舊 app.js → 必須 bump
+//           — 必須同步 bump sw.js CACHE_VERSION
+const AUDIO_CACHE_BUST = 'v2.21-seelig';
 const JSON_URL = `${CDN_BASE}/data/video-notes.json`;
 const RAW_JSON_URL = `${RAW_BASE}/data/video-notes.json`;
 // 本地 docs/data/ 優先，避免 raw GitHub 5min cache 延遲
