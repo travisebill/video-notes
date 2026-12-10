@@ -62,7 +62,10 @@
 // 2026-12-10：bump CACHE_VERSION（新增 Dr. Tina Seelig 好運筆記 + 逐字稿 + 三格式音檔）
 //           — 新增 .md / .txt 與音檔 → SW cache-first 需清舊快取
 //           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
-const CACHE_VERSION = 'v2026-12-10-seelig';
+// 2026-12-10 (v2)：bump CACHE_VERSION（Seelig 筆記事實修正後重建：概念表補回 51 條 + Section 19 標題 + 報紙實驗措辭對齊逐字稿）
+//           — .md / .txt 走 raw.githubusercontent 落到下方 runtime cache-first，需清舊稿
+//           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
+const CACHE_VERSION = 'v2026-12-10-seelig2';
 const APP_SHELL_CACHE = `app-shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `runtime-${CACHE_VERSION}`;
 
