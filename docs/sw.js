@@ -75,7 +75,10 @@
 // 2026-12-10 (v5)：bump CACHE_VERSION（Seelig 概念表補回第 52 條「驚喜（Surprise）」）
 //           — 筆記 .md 走 raw.githubusercontent 落到 runtime cache-first，需清舊稿
 //           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
-const CACHE_VERSION = 'v2026-12-10-seelig5';
+// 2026-12-10 (v6)：bump CACHE_VERSION（Seelig 延伸閱讀段用字對齊逐字稿：《Ingenious, the Innovation Engine》、《The Power of Moments》（《決定性瞬間的力量》）、作者名 Viktor Frankl）
+//           — 筆記 .md 走 raw.githubusercontent 落到 runtime cache-first，需清舊稿
+//           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
+const CACHE_VERSION = 'v2026-12-10-seelig6';
 const APP_SHELL_CACHE = `app-shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `runtime-${CACHE_VERSION}`;
 
