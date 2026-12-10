@@ -1,8 +1,8 @@
 # 🎬 Video Notes
 
 > YouTube 影片 / 技術文章 的結構化筆記 + 語音導覽。由 Ryo 🐱 自動整理。
-> **210 支內容** · 498 個音檔 · 136 個逐字稿 · 179 個口播稿
-> 最後更新 2026-11-30
+> **211 支內容** · 501 個音檔 · 137 個逐字稿 · 180 個口播稿
+> 最後更新 2026-12-10
 
 ---
 
@@ -15,7 +15,9 @@
 
 ## ⭐ 最新加入
 
-> 最近 18 支影片
+> 最近 19 支影片
+
+- **2026-12-07** | Dr. Tina Seelig（史丹福大學神經科學家、創業與創新課程教授 26 年、Stanford Knight-Hennessy Scholars 執行長、《What I Wish I Knew About Luck》作者） × Steven Bartlett（The Diary Of A CEO 主持 / 連續創業家 / Social Chain 共同創辦人 / 投資 Flying Tiger Copenhagen 等）| [The Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! - Dr Tina Seelig — 好運不是抽籤而是一組習慣的累積 / 命運 vs 好運 / 六維風險側寫 / 互惠原理與誘因方程式 / 報紙測試與注意力張開 / 拼棉被的人 vs 拼圖的人 / 框架風暴 / 5 美元挑戰 / Google 的 20% 時間變 80% 再變 120% / 1934 埃利斯島的移民文件](人物訪談/20261207_TinaSeelig_好運可以自己創造.md) · 1:49:05（6545s）· en-orig JSON3 自動字幕 + 繁中翻譯 · xiaotian_clone_v1 · Bar 1 1526 chars / Bar 2 0.00/1K / Bar 3 9.16%
 
 - **2026-11-28** | 聚焦360（YouTube 頻道，轉述 Jeremy Utley 專訪 EO 的內容） | [AI 讓大多數人創造力反而下降了，史丹佛教授找到原因｜Jeremy Utley](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) · 9:35（575s） · 中文旁白+英文原聲（逐字核對 EO 原片） · xiaotian_clone_v1 · Bar 1 1663 chars / Bar 2 0.00/1K / Bar 3 8.83%
 
@@ -48,6 +50,7 @@
 
 | 日期 | 標題 | 講者 | 時長 | Artifacts |
 |------|------|------|------|-----------|
+| 2026-12-07 | [The Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! - Dr Tina Seelig — 好運不是抽籤而是一組習慣的累積 / 命運 vs 好運 / 六維風險側寫 / 互惠原理與誘因方程式 / 報紙測試與注意力張開 / 拼棉被的人 vs 拼圖的人 / 框架風暴 / 5 美元挑戰 / Google 的 20% 時間變 80% 再變 120% / 1934 埃利斯島的移民文件](人物訪談/20261207_TinaSeelig_好運可以自己創造.md) | Dr. Tina Seelig（史丹福大學神經科學家、創業與創新課程教授 26 年、Stanford Knight-Hennessy Scholars 執行長、《What I Wish I Knew About Luck》作者）× Steven Bartlett（The Diary Of A CEO 主持） | 1:49:05（6545s） | [📄 note](人物訪談/20261207_TinaSeelig_好運可以自己創造.md) · [📝 逐字稿](transcripts/20261207_TinaSeelig_好運可以自己創造_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261207_TinaSeelig_好運可以自己創造_口播稿.txt) · [🔊 opus](audio/20261207_TinaSeelig_好運可以自己創造_口播稿.opus) · [🔊 m4a](audio/20261207_TinaSeelig_好運可以自己創造_口播稿.m4a) · [🔊 mp3](audio/20261207_TinaSeelig_好運可以自己創造_口播稿.mp3) |
 | 2026-11-28 | [AI 讓大多數人創造力反而下降了，史丹佛教授找到原因｜Jeremy Utley](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) | 聚焦360（YouTube 頻道，轉述 Jeremy Utley 專訪 EO 的內容） | 9:35（575s）（口播稿 5:15） | [📄 note](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) · [📝 逐字稿](transcripts/20261128_聚焦360_AI讓大多數人創造力反而下降_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.txt) · [🔊 opus](audio/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.opus) · [🔊 m4a](audio/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.m4a) · [🔊 mp3](audio/20261128_聚焦360_AI讓大多數人創造力反而下降_口播稿.mp3) |
 | 2026-11-23 | [The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! — 預言 2008 崩盤的人警告：AI 泡沫若兩家倒閉美國隔天衰退 + Nvidia 七成營收集中五客戶 + 資訊科技佔標普 500 四成（史上最大）+ 誘因永遠凌駕倫理 + 加密貨幣論述與資產反向而行 + 買房不如租屋 + 普通人唯一解：標普 500 指數基金](財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) | Steve Eisman × Steven Bartlett | 1:33:59（5639s） | [📄 note](財經分析/20261123_SteveEisman_AI泡沫與衰退預警.md) · [📝 逐字稿](transcripts/20261123_SteveEisman_AI泡沫與衰退預警_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.txt) · [🔊 opus](audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.opus) · [🔊 m4a](audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.m4a) · [🔊 mp3](audio/20261123_SteveEisman_AI泡沫與衰退預警_口播稿.mp3) |
 | 2026-11-14 | [The Brain Doctor That Figured Out The Cause Of Dementia - Dr. David Perlmutter — 阿茲海默症的主因不是斑塊而是代謝：大腦免疫 M2→M1 轉向 / 五大生活因子 / APOE4 是傾向非命運 / 1953 糖配給研究 −40% / 40Hz 光音 / Cochrane 否定 beta-amyloid 藥物](人物訪談/20261114_DavidPerlmutter_失智可預防.md) | Dr. David Perlmutter（Emory 大學醫學院營養學教授、board-certified 神經科醫師、《Brainwash》《Brain Defenders》作者）× 主持 Steven Bartlett（The Diary Of A CEO）| 1:55:45（6945s）（口播稿 3:01）| [📄 note](人物訪談/20261114_DavidPerlmutter_失智可預防.md) · [📝 逐字稿](transcripts/20261114_DavidPerlmutter_失智可預防_逐字稿.txt) · [🎙️ 口播稿](transcripts/20261114_DavidPerlmutter_失智可預防_口播稿.txt) · [🔊 opus](audio/20261114_DavidPerlmutter_失智可預防_口播稿.opus) · [🔊 m4a](audio/20261114_DavidPerlmutter_失智可預防_口播稿.m4a) · [🔊 mp3](audio/20261114_DavidPerlmutter_失智可預防_口播稿.mp3) |
@@ -421,7 +424,9 @@
 
 - 2026-09-21 | [Rick Rubin: The Only Skill That Matters Now Is The One Thing AI Can Never Steal! — AI 永遠偷不走的那項技能](人物訪談/20260921_RickRubin_TheOnlySkillAI.md) · Rick Rubin（傳奇音樂製作人，Def Jam 共同創辦人，《The Creative Act》《The Way of Code》作者）× Steven Bartlett · 2:46:30（9990s）｜Indefensible 規則 + The Way of Code（vibe coding 迷因→老莊式編碼哲學）+ 4 Phases of Creativity（Seed / Experimentation / Craft / Completion）+ Lazy Workaholic 不設 deadline + 身份是牢籠 + 33 歲憂鬱期 + AI 能否有創造力 + Studio Miracles
 
-### 💼 **商業 / 創業 / 經營**（1 支）
+### 💼 **商業 / 創業 / 經營**（2 支）
+
+- 2026-12-07 | [The Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! - Dr Tina Seelig — 好運不是抽籤而是一組習慣的累積 / 命運 vs 好運 / 六維風險側寫 / 互惠原理與誘因方程式 / 報紙測試與注意力張開 / 拼棉被的人 vs 拼圖的人 / 框架風暴 / 5 美元挑戰 / Google 的 20% 時間變 80% 再變 120% / 1934 埃利斯島的移民文件](人物訪談/20261207_TinaSeelig_好運可以自己創造.md) · Dr. Tina Seelig（史丹福大學神經科學家、創業與創新課程教授 26 年、Stanford Knight-Hennessy Scholars 執行長、《What I Wish I Knew About Luck》作者） × Steven Bartlett（The Diary Of A CEO 主持） · 1:49:05（6545s）｜好運是一組習慣的累積：命運 vs 好運、六維風險側寫與互補配偶、互惠與誘因方程式、注意力張開（報紙測試）、拼棉被的人框架風暴、5 美元挑戰、Google 的 20% 時間變 80% 再變 120%、1934 年埃利斯島的移民文件
 
 - 2026-07-20 | [Alex Hormozi's Warning: Stop Chasing AI, Build This Instead](人物訪談/20260720_AlexHormozi_StopChasingAIBuildThisInstead.md) · Alex Hormozi（$106M 身價、Acquisition.com 創辦人） · 2 小時 22 分鐘（AI 警告 + 客戶黏著 + Unicorn hiring + 母親過世那一季的持續前進）
 
@@ -505,6 +510,8 @@
 <a id="by-speaker"></a>
 ## 👥 按講者
 
+- **Dr. Tina Seelig（史丹福大學神經科學家、創業與創新課程教授 26 年、Stanford Knight-Hennessy Scholars 執行長、《What I Wish I Knew About Luck》作者）** · 2026-12-07 | [The Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! - Dr Tina Seelig — 好運不是抽籤而是一組習慣的累積 / 命運 vs 好運 / 六維風險側寫 / 互惠原理與誘因方程式 / 報紙測試與注意力張開 / 拼棉被的人 vs 拼圖的人 / 框架風暴 / 5 美元挑戰 / Google 的 20% 時間變 80% 再變 120% / 1934 埃利斯島的移民文件](人物訪談/20261207_TinaSeelig_好運可以自己創造.md) · 1:49:05（6545s）｜好運是一組習慣的累積：命運 vs 好運、六維風險側寫、互惠與誘因方程式、報紙測試與注意力、拼棉被的人框架風暴
+- **Steven Bartlett（The Diary Of A CEO 主持 / 連續創業家 / Social Chain 共同創辦人 / 投資 Flying Tiger Copenhagen 等）** · 2026-12-07 | [The Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! - Dr Tina Seelig — 好運不是抽籤而是一組習慣的累積 / 命運 vs 好運 / 六維風險側寫 / 互惠原理與誘因方程式 / 報紙測試與注意力張開 / 拼棉被的人 vs 拼圖的人 / 框架風暴 / 5 美元挑戰 / Google 的 20% 時間變 80% 再變 120% / 1934 埃利斯島的移民文件](人物訪談/20261207_TinaSeelig_好運可以自己創造.md) · 1:49:05（6545s）｜主持 Dr. Tina Seelig 訪談，橫跨機運與風險管理、創業與創新、創造力、互惠原理與決策偏誤
 - **聚焦360（YouTube 頻道，轉述 Jeremy Utley 專訪 EO 的內容）** · 2026-11-28 | [AI 讓大多數人創造力反而下降了，史丹佛教授找到原因｜Jeremy Utley](技術講座/20261128_聚焦360_AI讓大多數人創造力反而下降.md) · 9:35（575s） · 中文旁白+英文原聲（逐字核對 EO 原片） · xiaotian_clone_v1 · Bar 1 1663 chars / Bar 2 0.00/1K / Bar 3 8.83%
 - **Dr. David Perlmutter（Emory 大學醫學院營養學教授、board-certified 神經科醫師、《Brainwash》《Brain Defenders》作者）** · 2026-11-14 | [The Brain Doctor That Figured Out The Cause Of Dementia - Dr. David Perlmutter — DOAC 訪談](人物訪談/20261114_DavidPerlmutter_失智可預防.md) · 1:55:45（6945s）｜失智症是代謝與腦部免疫疾病 + M2→M1 微膠細胞轉向 + APOE4 風險數字 + 五大生活因子 + 1953 糖配給研究 + 40Hz 光音 + Cochrane 分析
 - **Steven Bartlett（The Diary Of A CEO 主持 / 連續創業家 / Social Chain 共同創辦人 / 投資 Flying Tiger Copenhagen 等）** · 2026-11-14 | [The Brain Doctor That Figured Out The Cause Of Dementia - Dr. David Perlmutter — DOAC 訪談](人物訪談/20261114_DavidPerlmutter_失智可預防.md) · 1:55:45（6945s）｜主持 Dr. David Perlmutter 訪談，橫跨失智症上游機理、生活方式介入、睡眠與飲食、腸道菌群、腦外傷與新興療法
@@ -650,11 +657,11 @@
 <a id="by-type"></a>
 ## 📂 按分類
 
-- 🎙️ **人物訪談**（37 支）→ [完整列表](人物訪談/README.md)
+- 🎙️ **人物訪談**（38 支）→ [完整列表](人物訪談/README.md)
 - 🌐 **國際局勢**（8 支）→ [完整列表](國際局勢/README.md)
 - 💰 **財經分析**（6 支）→ [完整列表](財經分析/README.md)
 - 🛠️ **技術講座**（159 支）→ [完整列表](技術講座/README.md)
 
 ---
 
-*最後更新：2026-11-30 | 由 [Ryo](https://github.com/travisebill) 自動維護 · 共 210 支內容*
+*最後更新：2026-12-10 | 由 [Ryo](https://github.com/travisebill) 自動維護 · 共 211 支內容*
