@@ -68,7 +68,11 @@
 // 2026-12-10 (v3)：bump CACHE_VERSION（Seelig 音檔導覽時長改為 ffprobe 動態實測，4 分 41 秒 → 4 分 56 秒）
 //           — .md 走 raw.githubusercontent cache-first，需清舊稿
 //           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
-const CACHE_VERSION = 'v2026-12-10-seelig3';
+// 2026-12-10 (v4)：bump CACHE_VERSION（筆記內 ../audio/… 相對連結改寫成 RAW_BASE 絕對 URL）
+//           — 修 Pages 站上音檔導覽連結 404（瀏覽器解析成 travisebill.github.io/audio/…）
+//           — app.js binary content 改變 → 必須 bump CACHE_VERSION
+//           — 與 app.js 的 AUDIO_CACHE_BUST 同步 bump，兩者永遠要一起改
+const CACHE_VERSION = 'v2026-12-10-seelig4';
 const APP_SHELL_CACHE = `app-shell-${CACHE_VERSION}`;
 const RUNTIME_CACHE = `runtime-${CACHE_VERSION}`;
 
