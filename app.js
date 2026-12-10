@@ -46,7 +46,9 @@ const RAW_BASE = 'https://raw.githubusercontent.com/travisebill/video-notes/main
 //           — 與 sw.js 的 CACHE_VERSION 同步 bump，兩者永遠要一起改
 // 2026-12-10 (v3)：bump v2.21 → v2.21-seelig3（Seelig 音檔導覽時長修正，SW 需清舊稿）
 //           — 與 sw.js 的 CACHE_VERSION 同步 bump，兩者永遠要一起改
-const AUDIO_CACHE_BUST = 'v2.21-seelig3';
+// 2026-12-10 (v4)：bump v2.21 → v2.21-seelig4（筆記內 ../audio/… 相對連結改寫成 RAW_BASE，修 Pages 站上 404）
+//           — 與 sw.js 的 CACHE_VERSION 同步 bump，兩者永遠要一起改
+const AUDIO_CACHE_BUST = 'v2.21-seelig4';
 const JSON_URL = `${CDN_BASE}/data/video-notes.json`;
 const RAW_JSON_URL = `${RAW_BASE}/data/video-notes.json`;
 // 本地 docs/data/ 優先，避免 raw GitHub 5min cache 延遲
@@ -1072,7 +1074,14 @@ document.addEventListener('alpine:init', () => {
         // markdown 才 render
         if (type === 'note') {
           const html = window.marked.parse(text);
-          this.renderedContent[cacheKey] = window.DOMPurify.sanitize(html);
+          // 2026-12-10：筆記內的相對連結（../audio/…、../transcripts/…）在 Pages 站上會被
+          //   瀏覽器解析成 https://travisebill.github.io/audio/… → 404
+          //   （音檔／逐字稿只存在 repo root 與 raw.githubusercontent，Pages 只部署 docs/）
+          //   筆記都在一層分類子目錄（人物訪談/、技術講座/…），故 "../X" == repo root 的 X
+          //   → 改寫成 RAW_BASE（repo root @main）絕對 URL。
+          //   單一渲染點修一次，全 repo 220 支筆記同時生效，不需改動任何 .md。
+          const fixedHtml = html.replace(/href="\.\.\//g, 'href="' + RAW_BASE + '/');
+          this.renderedContent[cacheKey] = window.DOMPurify.sanitize(fixedHtml);
         }
       } catch (e) {
         console.error(`Failed to load ${type} for ${videoId}:`, e);
