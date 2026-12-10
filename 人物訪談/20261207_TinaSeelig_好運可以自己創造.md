@@ -481,7 +481,7 @@
 
 ## 🎙️ 音檔導覽
 
-> MiniMax TTS 語音導覽（voice clone xiaotian_clone_v1, speech-2.8-hd），約 4 分 41 秒
+> MiniMax TTS 語音導覽（voice clone xiaotian_clone_v1, speech-2.8-hd），約 4 分 56 秒
 > 口播稿原文：transcripts/20261207_TinaSeelig_好運可以自己創造_口播稿.txt
 
 - [opus 2.3 MB](../audio/20261207_TinaSeelig_好運可以自己創造_口播稿.opus)（Telegram 友善）
