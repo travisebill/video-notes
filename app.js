@@ -48,7 +48,9 @@ const RAW_BASE = 'https://raw.githubusercontent.com/travisebill/video-notes/main
 //           — 與 sw.js 的 CACHE_VERSION 同步 bump，兩者永遠要一起改
 // 2026-12-10 (v4)：bump v2.21 → v2.21-seelig4（筆記內 ../audio/… 相對連結改寫成 RAW_BASE，修 Pages 站上 404）
 //           — 與 sw.js 的 CACHE_VERSION 同步 bump，兩者永遠要一起改
-const AUDIO_CACHE_BUST = 'v2.21-seelig4';
+// 2026-12-10 (v5)：bump v2.21 → v2.21-seelig5（Seelig 概念表補回第 52 條，SW 需清舊稿）
+//           — 與 sw.js 的 CACHE_VERSION 同步 bump，兩者永遠要一起改
+const AUDIO_CACHE_BUST = 'v2.21-seelig5';
 const JSON_URL = `${CDN_BASE}/data/video-notes.json`;
 const RAW_JSON_URL = `${RAW_BASE}/data/video-notes.json`;
 // 本地 docs/data/ 優先，避免 raw GitHub 5min cache 延遲
